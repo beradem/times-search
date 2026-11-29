@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T13:15:34.537808+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1915,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "CAPTAIN TURNER TESTIFIES; Obeyed His Orders as to Lusitania's Course -- Asked No Escort. GOT ADMIRALTY'S WARNINGS But Declines to Tell Their Nature -- Going at 18 Knots to Reach Liverpool Near High Water. SAW ONLY ONE TORPEDO And Thinks Explosion Probably Wrecked Bulkheads, Explaining the Swift Sinking. NO NOTICE GIVEN BY THE FOE Jury's Verdict Holds All Law Violated -- Condoles with America on Loss of Lives. VERDICT OF MURDER BY CORONER'S JURY",
+          "summary": "testimony of Capt. Turner at inquest",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Richmond_Kelly_Turner_%28cropped%29.jpg/1280px-Richmond_Kelly_Turner_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1915/05/11/archives/captain-turner-testifies-obeyed-his-orders-as-to-lusitanias-course.html"
+        },
+        {
+          "headline": "ALLIES NOW HOLD SIX POSITIONS ON DARDANELLES; Official Report Describes Successful Landings Against Strong Defense. EFFECTED WITH HEAVY LOSS Land Forces Suffered Most, but Some Ships Were Lost, One a Destroyer. TURKISH TROOPSHIP SUNK Hit by Queen Elizabeth's Shells, Fired Across the Gallipoli Peninsula -- Forts Bombarded. BRITISH HAVE INTRENCHED One Line Runs Across Southern Part of Peninsula, Which Invaders Control. TURKS REPORT REPULSES Assert That All But One Landing Attempt Failed, and They Damaged Three Warships.",
+          "summary": "Allies hold six positions on Dardanelles; congratulatory dispatch from King George to commanders; Turks report failure of Allies and sinking of one warship",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Schlacht_am_Wei%C3%9Fen_Berg_C-K_063.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1915/05/01/archives/allies-now-hold-six-positions-on-dardanelles-official-report.html"
+        },
+        {
+          "headline": "SUBMARINE WAR ON MERCHANTMEN ALREADY HALTED; Order Given by German Officials Soon After Great Outcry Over the Lusitania. MAY BE FIRST CONCESSION And Reply to Our Note May Include Offer to Suspend Operations Pending Negotiations. ANSWER TO BE DELAYED Italy's Action Awaited as a Possible Influence for or Against the War Zone Order. OR A NOTE TO THE ALLIES Germany Said to Hope for a New Demand for the Passage of Non-contraband Articles. SUBMARINE WAR ON MERCHANTMEN HALTS",
+          "summary": "Germany halts submarine warfare pending negotiations",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Relations_between_Germany_and_the_world.png/1280px-Relations_between_Germany_and_the_world.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1915/05/19/archives/submarine-war-on-merchantmen-already-halted-order-given-by-german.html"
+        },
+        {
+          "headline": "KING OF ITALY RETAINS CABINET; PEOPLE WANT WAR; Refusal to Let Salandra and Sonnino Resign Averts Revolution in Rome. TROOPS HOLD THE CAPITAL Mobs Smash Into Chamber of Deputies and Riot All Over the City. GERMAN SHOPS WRECKED Angry Demonstrations Held Throughout the Country -- Street Fighting in Milan. KING OF ITALY RETAINS CABINET",
+          "summary": "Salandra's resignation accepted; Marcoro to appoint new Cabinet; popular indignation runs high; Giolitti's life threatened",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bergwandeltocht_van_Peio_Paese_naar_Lago_Covel_%281%2C839_m%29_in_het_Nationaal_park_Stelvio_%28Italy%29_23.jpg/1280px-Bergwandeltocht_van_Peio_Paese_naar_Lago_Covel_%281%2C839_m%29_in_het_Nationaal_park_Stelvio_%28Italy%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1915/05/15/archives/king-of-italy-retains-cabinet-people-want-war-refusal-to-let.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Richmond_Kelly_Turner_%28cropped%29.jpg/1280px-Richmond_Kelly_Turner_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: CAPTAIN TURNER TESTIFIES; ALLIES NOW HOLD SIX POSITIONS ON DARDANELLES; SUBMARINE WAR ON MERCHANTMEN ALREADY HALTED.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.452
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1903,
+        "month": 12
+      },
+      "stories": [
+        {
+          "headline": "LABOR'S NEW DOCTRINE; Carroil D. Wright Says Wages System Will Pass Away. Demand of Workingmen Is to Acquire Interest as Investors -- England and Germany's Advances.",
+          "summary": "On the wage question; Philadelphia Ethical Soc; Cooper Union",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Portrait_of_Milton_Friedman.jpg/1280px-Portrait_of_Milton_Friedman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/14/archives/labors-new-doctrine-carroil-d-wright-says-wages-system-will-pass.html"
+        },
+        {
+          "headline": "SWAM IN RAGING SEA TO SAVE TORPEDO BOAT; Brooklyn Jackie Took a Line to the Submarine Craft Adder. COMPANION BOAT IS ASHORE The Moccasin Appears to be Only Slightly Damaged -- Machinery of the Adder Badly Affected.",
+          "summary": "Deering praised by Lt. England; saved the Adder",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1903/12/05/archives/swam-in-raging-sea-to-save-torpedo-boat-brooklyn-jackie-took-a-line.html"
+        },
+        {
+          "headline": "CHICAGO STRIKERS BOYCOTT FUNERALS; Prevent Carriages from Taking Part in Processions. Body of Judge Taken to the Grave in an Undertaker's Wagon -- Police Promise Protection.",
+          "summary": "Funerals Boycotted",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/20/archives/chicago-strikers-boycott-funerals-prevent-carriages-from-taking.html"
+        },
+        {
+          "headline": "COLOMBIA WAS WARNED; Correspondence Between Messrs, Hay and Beaupre Made Public. After Recognition of Panama, Colombian Council Voted 10 to 1 to Hand Minister Beaupre His Passports.",
+          "summary": "3d set of papers sent in, Hay-Beaupre letters",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_01.JPG/1280px-Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/20/archives/colombia-was-warned-correspondence-between-messrs-hay-and-beaupre.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Portrait_of_Milton_Friedman.jpg/1280px-Portrait_of_Milton_Friedman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: LABOR'S NEW DOCTRINE; SWAM IN RAGING SEA TO SAVE TORPEDO BOAT; CHICAGO STRIKERS BOYCOTT FUNERALS.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.333
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1863,
+        "month": 7
+      },
+      "stories": [
+        {
+          "headline": "THE CAVALRY SERVICE.; Details of the Operations of Our Cavalry During the Campaign Against Lee. Fifteen Battles Fought Within Sixteen Days. The Battles of Hanover, Hunterstown, Gettysburgh, Monterey, Smithsburgh, Hagerstown, (3) Williamsport, (3) Boonsboro, (2) Funkstown, Antietam Creek and Falling Waters:The Results---Incidents---The Night Attack Upon the Enemy's Train, &c. THE BATTLE AT HANOVER. THE BATTLE AT HUNTERSTOWN. THE BATTLE AT SMITHSBURGH. THE BATTLE OF HAGERSTOWN AND WILLIAMSPORT. THE BATTLES AT AND NEAR BOONSBORO, FUNKTOWN AND ANTIETAM CREEK. THE SECOND BATTLE AT HAGERSTOWN. THE LEFT AT WILLIAMSPORT GEN. BUFORD'S DIVISION. THE RIGHT AT GETTYSBURGH. WHAT HAS BEEN ACCOMPLISHED. THE FLYING ARTILLERY.",
+          "summary": "Cavalry Operations during the Pennsylvania Campaign; the Cavalry Battle of",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Teenmurtidelhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1863/07/21/archives/the-cavalry-service-details-of-the-operations-of-our-cavalry-during.html"
+        },
+        {
+          "headline": "THE MOB IN NEW-YORK.; Resistance to the Draft--Rioting and Bloodshed. Conscription Offices Sacked and Burned. Private Dwellings Pillaged and Fired. An ARMORY AND A HOTEL DESTROYED. Colored people Assaulted--An Unoffending Black Man Hung.The Tribune office Attacked--The Colored Orphan Asylum Ransacked and Burned--Other Outrages and Incidents.A DAY OF INFAMY AND DISGRACE. ATTACK UPON SUPERINTENDENT KENNEDY. THE ATTACK ON THE ARMORY IN SECOND-AVENUE. SCENES BY AN EYE-WITNESS. BURNING OF THE ORPHAN ASYLUM FOR COLORED CHILDREN. ATTACK ON THE TRIBUNE OFFICE. OUTRAGES UPON COLORED PERSONS. COURAGEOUS ACTION OF THE POLICE. THE ATTACK ON THE MAYOR'S RESIDENCE. MEETING OF EX-OFFICERS AT THE ARMORY OF THE SEVENTH REGIMENT. CHARACTER OF THE MOB. ROVING RIOTERS. APPREHENDED ATTACK ON THE POLICE HEADQUARTERS. THE HOUSES BURNED IN LEXINGTON-AVENUE. DESTRUCTION OF A BLOCK ON BROADWAY. BULL'S HEAD HOTEL. A STATION-HOUSE AND THE RESIDENCE OF THE CITY POSTMASTER BURNED. THIEVES AND PICKPOCKETS. THE POLICE. PREPARATIONS FOR TO-DAY. WHAT WAS DONE IN B",
+          "summary": "Attack on Tribune Office; Burning of Colored Orphan Asylum",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Stele_of_Vultures_detail_01a.jpg/1280px-Stele_of_Vultures_detail_01a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1863/07/14/archives/the-mob-in-newyork-resistance-to-the-draftrioting-and-bloodshed.html"
+        },
+        {
+          "headline": "ONE WEEK LATER FROM EUROPE.; The City of New-York at this Port and the Scotia off Cape Race. Reported Capture of the Steamship Moses Taylor bythe Alabama.Important Proceedings in the British Parliament.Mr. Roebuck Withdraws his Motion forRecognition. Mr. Lindsay Explains theVisit to the French Emperor.The News of Lee's Defeat Receivedin England.The London Times Does Not See the Ground of Mr. Lincoln's Hopeful Anticipations.The Principal Struggle to Take Place atVicksburgh and Port Hudson. ASPECT OF THE POLISH QUESTION.",
+          "summary": "Roebuck, J. A.; Motion--Speech; also of Mr. Lindsay, >amp;c.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Paasikivi_ja_Voroshilov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1863/07/26/archives/one-week-later-from-europe-the-city-of-newyork-at-this-port-and-the.html"
+        },
+        {
+          "headline": "The Siego of Fort Wagner.; CONDUCT OF THE MASSACHUSETTS NEGRO REGIMENT.",
+          "summary": "Strong, Gen. G. C., wounded at Fort Wagner",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1863/07/31/archives/the-siego-of-fort-wagner-conduct-of-the-massachusetts-negro.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Teenmurtidelhi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: THE CAVALRY SERVICE.; THE MOB IN NEW-YORK.; ONE WEEK LATER FROM EUROPE..",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.166
+      }
+    }
+  ]
+}
