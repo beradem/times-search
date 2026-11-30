@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T15:14:08.403492+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 2010,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "BP Is Criticized\r\nOver Oil Spill, but U.S. Missed\r\nChances to Act",
+          "summary": "As oil edged toward the Louisiana coast and officials assailed BP America’s response, a government agency also said the flow from a seabed oil well could grow much larger.",
+          "image": "https://static01.nyt.com/images/2010/05/01/us/01gulf1-cnd/01gulf1-cnd-articleLarge.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2010/05/01/us/01gulf.html"
+        },
+        {
+          "headline": "Republicans Reject Finance Bill Again, and Offer a Plan of Their Own",
+          "summary": "The Senate rejected a second Democratic attempt to bring the regulatory bill to the floor of the Senate, prompting a rebuke from President Obama.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/London.bankofengland.arp.jpg/1280px-London.bankofengland.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2010/04/28/business/28regulate.html"
+        },
+        {
+          "headline": "Mortgage Deals\r\nUnder Scrutiny as Goldman Faces Senators",
+          "summary": "The legal storm buffeting Goldman Sachs continued to rage Tuesday just ahead of what is expected to be a contentious Senate hearing into its actions during the housing crisis.",
+          "image": "https://static01.nyt.com/images/2010/04/27/business/27goldman_CA0/27goldman_CA0-thumbStandard.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2010/04/27/business/27goldman.html"
+        },
+        {
+          "headline": "Elite U.S. Units Step Up Effort in Afghan City Before Attack",
+          "summary": "Elite forces are picking off insurgents to weaken the Taliban as the looming battle for Kandahar is shaping up as the pivotal test of President Obama’s Afghanistan strategy.",
+          "image": "https://static01.nyt.com/images/2010/04/26/world/26kandahar_CA0/26kandahar_CA0-articleLarge.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2010/04/26/world/asia/26kandahar.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2010/05/01/us/01gulf1-cnd/01gulf1-cnd-articleLarge.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: BP Is Criticized\r\nOver Oil Spill, but U.S. Missed\r\nChances to Act; Republicans Reject Finance Bill Again, and Offer a Plan of Their Own; Mortgage Deals\r\nUnder Scrutiny as Goldman Faces Senators.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.58
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1973,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "VIETNAM PEACE PACTS SIGNED; AMERICA'S LONGEST WAR HALTS",
+          "summary": "Comment on depressed state of stock and bond mkts stemming from fears about effect of new Phase 3 econ program and related problems; notes mkt failed to react to signing of peace pact in Vietnam",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1973/01/28/archives/vietnam-peace-pacts-signed-americas-longest-war-halts-built-on.html"
+        },
+        {
+          "headline": "KISSINGER ENDS ‘USEFUL’ SESSIONS WITH THO AND RETURNS TO REPORT; SAYS NIXON WILL DECIDE NEXT STEP",
+          "summary": "Comment on developments in Kissinger-Le Duc Tho private peace talks in Paris; comment on issues Nixon deems crucial for a 'peace of justice and conciliation and on problems of truce acceptance by S Vietnamese Pres Nguyen Van Thieu; Kissinger illus",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/VOV_Headquarters.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1973/01/14/archives/kissinger-ends-useful-sessions-with-the-and-returns-to-report-says.html"
+        },
+        {
+          "headline": "NIXON' ECONOMIC REPORT PREDICTS SLOWER GROWTH AND SAYS IT IS DESIRABLE",
+          "summary": "Econ Rept",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Workshop_Session_-_ICT_Economic_and_Industry_Expert_Roundtable-_Emerging_Trends_in_Economic_and_Finance_of_Telecommunication-ICTs.jpg/1280px-Workshop_Session_-_ICT_Economic_and_Industry_Expert_Roundtable-_Emerging_Trends_in_Economic_and_Finance_of_Telecommunication-ICTs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1973/01/31/archives/nixons-economic-report-predicts-slower-growth-and-says-it-is.html"
+        },
+        {
+          "headline": "MANDATORY WAGE‐PRICE CONTROLS ENDED EXCEPT IN FOOD, HEALTH, BUILDING FIELDS; NIXON CALLS FOR VOLUNTARY COMPLIANCE",
+          "summary": "Pres Nixon on ends wage and price controls, except for those involving health care, food and construction, replacing them with system relying mainly on 'voluntary cooperation'; surveillance will be focused on wage trends for health care",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Richard_Nixon_presidential_portrait_%282%29.jpg/1280px-Richard_Nixon_presidential_portrait_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1973/01/12/archives/mandatory-wageprice-controls-ended-except-in-food-health-building.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: VIETNAM PEACE PACTS SIGNED; KISSINGER ENDS ‘USEFUL’ SESSIONS WITH THO AND RETURNS TO REPORT; NIXON' ECONOMIC REPORT PREDICTS SLOWER GROWTH AND SAYS IT IS DESIRABLE.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.705
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1919,
+        "month": 6
+      },
+      "stories": [
+        {
+          "headline": "BIG FIVE FINISH REVISING TREATY; DELIVER IT MONDAY; Germans Must Sign by Saturday or Face New Invasionand Blockade. MARCH TO BEGIN SUNDAY If Immediate Acceptance Is Given Signing Will Take Placeat Versailles Tomorrow. CIVIL RULE FOR RHINE AREA New Draft Provides for Superseding Martial Law in Occupied Regions. Senate Action Will Have No Effect on Treaty Plans BIG FIVE FINISH REVISING TREATY",
+          "summary": "ed, The consequences",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Crocus_City_Hall_sign_after_attack_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1919/06/15/archives/big-five-finish-revising-treaty-deliver-it-monday-germans-must-sign.html"
+        },
+        {
+          "headline": "TREATY \"LEAK\" IS TRACED; Entitled to Document as Red Cross Ofificial, Davison Testifies. DENIES ANY IMPROPRIETY Root, Too, Resents Imputation in Senate That Text Was \"Stolen Goods.\" OTHER BANKERS ARE HEARD Morgan and Vanderlip Deny Having Seen Copy--Inquiry Likely to be Dropped. Light on State of Europe. Only One Copy Traced. Testimony on Treaty Leak tJAT mAY rESULT IN Inquiry Being Droppe. Root on Wilson's Course. Likely to Suspend Inquiry. Telegram from Mr. Schiff. Ban Merely on Distribution. Rights of the Senate. \"President of the World.\" As to Other Copies in New York. Condition of Europe. Got Treaty from Lamont. Heard of Other Copies Here. Mr. Vanderlip's Testimony. Increase of Foreign Loans. LAMONT WITHHOLDS COMMENT Silent in Paris About Subpoena to Testify at Leak Hearing. SYMPATHETIC WITH SENATE. Several London Papers Like Its Action in Publishing Treaty.",
+          "summary": "was shown copy of treaty by E. Root, latter tells Sen Foreign Relations Com",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Schlacht_am_Wei%C3%9Fen_Berg_C-K_063.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1919/06/12/archives/treaty-leak-is-traced-entitled-to-document-as-red-cross-ofificial.html"
+        },
+        {
+          "headline": "TO COURT-MARTIAL GERMAN ADMIRAL FOR SINKING SHIPS; Paris Council to Take Up Question of Punishment forFleet's Loss.SHOT OWN MEN AT SCAPACrews Rebelled as the ShipsSank in Clouds of Steam, DeClare Witnesses.BERLIN SEES NEW PENALTYItalians and French Lament the Loss of Ships Destined asTheir Share. Sunk Ships on Concerted Signal TO COURT-MARTIAL GERMAN ADMIRAL Many of the 5,000 Sailors Missing. Ships Plunged in Clouds of Steam. British Hauled Down Enemy Flag. Germans Leaped Into the Sea. DENY OTHER SINKINGS. Report That Home Fleet Was Sunk by Sailors Contradicted. BRITISH KNEW OF DANGER. But It Was Practically Impossible to Keep Full Watch. REPARATIONS COVER SINKING. Paris Sees No Change in Situation Affecting Peace. BERLIN SEES MORE TO PAY. Public Makes No Demonstration on First News of Fleet.",
+          "summary": "will be court-martialed",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Germaine_de_Sta%C3%ABl_-_De_l%27Allemagne.jpg/1280px-Germaine_de_Sta%C3%ABl_-_De_l%27Allemagne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1919/06/24/archives/to-courtmartial-german-admiral-for-sinking-ships-paris-council-to.html"
+        },
+        {
+          "headline": "LUSTY BRITISH CHEERS FOR FLIER; Gracefully She Drops in Plymouth Harbor, Escorted from Far Out at Seaby British Airplanes.GREETED BY MAYOR AT THE MAYFLOWER ROCKAcclaimed by Throngs in Narrow Streets--500 Mile Trip from Ferrol Made At 72-Mile ClipLeaky Radiator Caused Mondego Halt. Flying Escort Puts to Sea. First Glimpse of the Ocean Crosser. Leaky Water Jacket Brought Her Down at Mondega River. Wireless Reports to the Rochester. At the Mayflower Stone. Calm Demeanor of the Crew Excites General Comment. Navy Doesn't Want to Gamble, Says Towers.",
+          "summary": "tells of arrival of NC-4 at Plymouth",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg/1280px-President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1919/06/01/archives/lusty-british-cheers-for-flier-gracefully-she-drops-in-plymouth.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Crocus_City_Hall_sign_after_attack_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: BIG FIVE FINISH REVISING TREATY; TREATY \"LEAK\" IS TRACED; TO COURT-MARTIAL GERMAN ADMIRAL FOR SINKING SHIPS.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.605
+      }
+    }
+  ]
+}
