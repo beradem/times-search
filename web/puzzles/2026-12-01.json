@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T22:29:46.996329+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1950,
+        "month": 6
+      },
+      "stories": [
+        {
+          "headline": "WAR IS DECLARED BY NORTH KOREANS; FIGHTING ON BORDER; Communist Regime Attacks South Republic, Uses Tanks --Broadcasts Hostilities FIRST DRIVE SEEN CURBED United States, Holding Soviet Responsible, Watches Event --Plea to U.N. Likely",
+          "summary": "N Korea invades S Korea; declares war; Kaesong seized; Ongjin peninsula reptd penetrated; tanks used, Chunchon area; landing below Kangnung reptd; US Amb to Korea Muccio urges Amers not to move pending check on Communists plans, radio s; 8 Amer Meth missionaries believed in Kaesong",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chosin.jpg/1280px-Chosin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1950/06/25/archives/war-is-declared-by-north-koreans-fighting-on-border-communist.html"
+        },
+        {
+          "headline": "ACHESON PICTURES COMMUNIST SURGE ISOLATING AMERICA; Warns Governors Divided U.S. Might Let Soviet Win Europe and Asia Without a Shot LAUDS STATE DEPARTMENT Secretary of State Discusses Policies With Executives and Is Received With Acclaim Calls Staff \"Clean, Loyal\" Acheson Wins Praise in Foreign Policy Discussion With Governors Point Four Plan Described Criticized 'Coming and Going' Pays Tribute to Peurifoy Discounts Britain's Stand",
+          "summary": "Acheson minimizes manifesto",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/UCB_Miscellaneous_Symbols_Supplement.png/1280px-UCB_Miscellaneous_Symbols_Supplement.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1950/06/21/archives/acheson-pictures-communist-surge-isolating-america-warns-governors.html"
+        },
+        {
+          "headline": "KOREA HAMPERED BY TRADING CURBS; Lack of 'Know How' on the Markets and 2 Money Rates Also Impair Development Regime Limits Mark-Ups 2 Export Money Rates",
+          "summary": "Curbs hampering trade development discussed",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Provisional_Government_of_the_Republic_of_Korea_1921.jpg/1280px-Provisional_Government_of_the_Republic_of_Korea_1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1950/06/04/archives/korea-hampered-by-trading-curbs-lack-of-know-how-on-the-markets-and.html"
+        },
+        {
+          "headline": "ATTLEE QUALIFIES PARTY'S REJECTION OF EUROPEAN UNITY; Disavows Manifesto as Policy of Government and Voices Readiness to Cooperate TALK CREATES CONFUSION Many Britons Remain Puzzled on Issue--Opposition Sees Duplicity, Maps Attack Faulty Liaison Seen Procedure Held Mysterious Attlee Qualifies Party Attitude Against European Unity Moves Technical Cause of Break Voices Desire to Help",
+          "summary": "Prime Min Attlee holds formative phase near; says GB will lead",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Deforestation_central_Europe_-_Rodungen_Mitteleuropa.jpg/1280px-Deforestation_central_Europe_-_Rodungen_Mitteleuropa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1950/06/14/archives/attlee-qualifies-partys-rejection-of-european-unity-disavows.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chosin.jpg/1280px-Chosin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: WAR IS DECLARED BY NORTH KOREANS; ACHESON PICTURES COMMUNIST SURGE ISOLATING AMERICA; KOREA HAMPERED BY TRADING CURBS.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.577
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1920,
+        "month": 8
+      },
+      "stories": [
+        {
+          "headline": "TENNESSEE COMPLETES SUFFRAGE VICTORY; MOVE TO RECONSIDER IS FEARED TODAY; PARTIES SPUR BATTLE FOR WOMEN'S VOTES; AMENDMENT WINS, 50 TO 46 \"Antis\" May Attempt to Force Fight for Rescinding it.TWO DAYS LEFT FOR ACTIONOpponents Prepare to AttackRatification on Constitutional Grounds.CONVERTED BY HIS MOTHERLegislator Whose Vote Turnedthe Scale Is Lionized bythe Suffragists.",
+          "summary": "NASHVILLE, Penn.,.--The amendment extending equal suffrage to American women was ratified today for inclusion in the Federal Constitution, the lower house of the Tennessee Legislature voting 50 to 46 to concur in the Senate resolution adopted Friday, 25 to 4. The action of the House made Tennessee the thirty-sixth State to approve the amendment.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mrs._Weller_158005v_%28cropped%29.jpg/1280px-Mrs._Weller_158005v_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1920/08/19/archives/tennessee-completes-suffrage-victory-move-to-reconsider-is-feared.html"
+        },
+        {
+          "headline": "RAILWAYS GET $1,500,000,000 MORE IN RATES; 40 PER CENT. FREUGHT INCREASE IN EAST; ALL PASSENGER FARES TO GO UP 20 PER CENT.; ROADS TO EARN 6 PER CENT. Investment Is Fixed by the Commission at $18,900,000,000. WESTERN ROADS DIVIDED \"Mountain Pacific Group\" Is Formed--South Gets 25% Increase and West 35%.SURCHARGE ON PULLMANSThis Goes to the Roads--MilkWill Pay 20% More, as WillExcess Baggage.",
+          "summary": "WASHINGTON, D.C.,.--Increases in rates were granted this afternoon by the Interstate Commerce Commission to the railroads which will bring $1,400,000,000, or perhaps $1,500,000,000 additional revenue to the systems, according to calculations made tonight.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1920/08/01/archives/railways-get-1500000000-more-in-rates-40-per-cent-freught-increase.html"
+        },
+        {
+          "headline": "REDS FLEE BEFORE POLES, ABANDON GUNS; 30,000 CUT OFF, BREST-LITOVSK CAPTURED; SOVIET PLEDGES POLISH INDEPENDENCE; SIX RED DIVISIONS TRAPPED Capture of 30,000 to 40,000 Prisoners Expected on East Front.SEVEN DIVISIONS CRUSHEDPilsudski Moving Troops to CutOff Russians' Main Lineof Retreat.BUDENNY HELD AT LEMBERG Soviet Cavalry Leader Only 9 Miles from That City--Polish Peasants Fight with Scythes.",
+          "summary": "PARIS,.--The Polish success on the right and centre continues to develop favorably and the Red troops that have been attacking Warsaw are in full flight along the road to Bialystok to escape General Filsudski's enveloping movement.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Battle_of_Tsushima%2C_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1920/08/21/archives/reds-flee-before-poles-abandon-guns-30000-cut-off-brestlitovsk.html"
+        },
+        {
+          "headline": "REDS IN DESPERATE RALLY TO SAVE ARMY; POLES, WARNED BY WILSON, WON'T INVADE; PREMIERS BAR DEMAND TO DISARM POLAND; TRAPS ARE CLOSED ON REDS Northwest Troops Must Cut Through, Yield, or Flee Into Prussia. ESTIMATE 75,000 PRISONERS Bialystok Taken as Two Armies Under Haller and Pilsudski Strike Russian Centre. LEMBERG SAVED FROM FOE Budenny's Cavalry Retreats Toward Southeast--7,000 Reds Interned in Prussia.",
+          "summary": "WARSAW, (Associated Press) --The Russian Bolshevist forces are re acting virtually along the whole line in an effort to save the remnants of the Red Army, but they have so far been easily frustrated by the Poles.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1920/08/24/archives/reds-in-desperate-rally-to-save-army-poles-warned-by-wilson-wont-in.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mrs._Weller_158005v_%28cropped%29.jpg/1280px-Mrs._Weller_158005v_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: TENNESSEE COMPLETES SUFFRAGE VICTORY; RAILWAYS GET $1,500,000,000 MORE IN RATES; REDS FLEE BEFORE POLES, ABANDON GUNS.",
+      "ranking": {
+        "mode": "headline-richness",
+        "keyword_coverage": 0.001
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1912,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "THRILLING STORY BY TITANIC'S SURVIVING WIRELESS MAN; Bride Tells How He and Phillips Worked and How He Finished a Stoker Who Tried to Steal Phillips's Life Belt -- Ship Sank to Tune of \"Autumn\"",
+          "summary": "Carpathia in NYC with 745 survivors including 206 crewmen and 4 officers; 1,595 perished; survivors say ship sank while band stood on deck playing song 'Autumn'; Titanic's surviving wireless operator H Bride tells how he and Phillips sent messages for help; eyewitnesses give accts of sinking, acts of heroism and reactions to disaster; say many women refused to be rescued without husbands; fireman H Senior tells how Smith refused to be saved; Carpathia wireless operator H T Cottam acct of how he recd and responded to Titanic's 'CQD,'",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jack_George_Phillips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1912/04/19/archives/thrilling-story-by-titanics-surviving-wireless-man-bride-tells-how.html"
+        },
+        {
+          "headline": "WEST VIRGINIA ALSO WON BY ROOSEVELT; Colonel Carries 24 Counties, Which Gives Him a Majority of State Convention Delegates.",
+          "summary": "Results of primaries in 24 counties",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1912/04/21/archives/west-virginia-also-won-by-roosevelt-colonel-carries-24-counties.html"
+        },
+        {
+          "headline": "SAIONJI'S REPLY ENDS MAGDALENA BUGABOO; Japanese Premier's Message to The Time, Washington Agrees, Closes the \"Incident.\"",
+          "summary": "Washington considers incident closed; Taft readying reply to Lodge resolution",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/1280px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1912/04/07/archives/saionjis-reply-ends-magdalena-bugaboo-japanese-premiers-message-to.html"
+        },
+        {
+          "headline": "$100,000,000 PRICE ON RAILWAY MERGER; New Haven Must Spend This on Improvements, Says Foss, to Take Over Boston & Maine.",
+          "summary": "Gov E N Foss message to pub urges letting NY,NH&H lease Boston & Maine on condition it spend $100 million for improvements in and near Boston",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1912/04/11/archives/100000000-price-on-railway-merger-new-haven-must-spend-this-on.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jack_George_Phillips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: THRILLING STORY BY TITANIC'S SURVIVING WIRELESS MAN; WEST VIRGINIA ALSO WON BY ROOSEVELT; SAIONJI'S REPLY ENDS MAGDALENA BUGABOO.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.4
+      }
+    }
+  ]
+}
