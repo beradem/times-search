@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:08:10.004592+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1991,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "WAR IN THE GULF: The Overview; IRAQIS FIRE MISSILES AT ISRAELI CITIES AFTER SECOND DAY OF ALLIED BOMBING; U.S. DISCOURAGES AN ISRAELI RESPONSE",
+          "summary": "After a day of allied successes in the war against Iraq, Baghdad struck back today with missile attacks on Israel and Saudi Arabia. Preliminary reports indicated that seven Iraqi missiles hit Israel, and there were reports of injuries but no deaths. The missiles did not appear to be armed with chemical warheads.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg/1280px-USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1991/01/18/world/war-gulf-overview-iraqis-fire-missiles-israeli-cities-after-second-day-allied.html"
+        },
+        {
+          "headline": "Mideast Crisis Threatens Unlikely Victim: Junk Mail",
+          "summary": "The prospect of war in the Persian Gulf may have one unlikely beneficiary: the nation's overstuffed mailboxes. Many direct marketing consultants say they are advising their clients to postpone plans to send out junk mail until after, the date when the United Nations has authorized the use of force to end Iraq's occupation of Kuwait. January is normally a peak month for mailing magazine subscription solicitations, catalogues and sweepstakes. But the consultants say they are deferring to a debated piece of direct marketing folklore that originated on,, the day President Kennedy was assassinated: Never send junk mail into the face of a national crisis, or you risk losing your customers to the television screen.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/UStanks_baghdad_2003.JPEG/1280px-UStanks_baghdad_2003.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1991/01/09/business/mideast-crisis-threatens-unlikely-victim-junk-mail.html"
+        },
+        {
+          "headline": "Military Contractors Struggle as Rules of the Game Change",
+          "summary": "A recent effort by the Navy and two of its largest contractors to save the troubled A-12 warplane is the clearest illustration yet of how policies intended for the arms buildup of the 's are haunting the military and its suppliers in an era of declining budgets. Even before they absorb the full impact of the coming shrinkage of the nation's combat forces, military contractors are reeling. They are victims of their own overly optimistic business projections and harsh terms imposed by the Pentagon in the last decade in an ill-fated attempt to hold down costs. Policies Built by $500 Hammers The builders of the A-12, for example, the McDonnell Douglas Corporation and the General Dynamics Corporation, agreed to develop the plane for a predetermined price, a condition of the contract. As in other fixed-price arrangements, the contractors ran into unforeseen technical problems that led to expenses far higher than the value of the contract, more than $1 billion higher with the A-12.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/71st_Fighter-Interceptor_Squadron_F-106_58-0775_1970.jpg/1280px-71st_Fighter-Interceptor_Squadron_F-106_58-0775_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1991/01/06/us/military-contractors-struggle-as-rules-of-the-game-change.html"
+        },
+        {
+          "headline": "The Incessant Lure of Kuwait's Oil",
+          "summary": "Kuwaiti oil is, after all, the immediate prize of the Persian Gulf crisis. But the oil was never supposed to be there. The world's great experts insisted that Kuwait would be dry of it, and the timing of its discovery was the peculiar result of the obsessions of a mining engineer from New Zealand and a noodle vendor in Japan. Thereafter, the development and shifting ownership of Kuwaiti oil embody much of the story of world oil -- from the end of World War I to the ticking clock of the current conflict with Iraq. The New Zealander, Frank Holmes, had knocked around the world for years as a mining engineer before ending up in World War I as a quartermaster in the British Army with the rank of major. On a beef-buying expedition to Ethiopia, he heard from Arab traders about oil seepages along the Arabian side of the Persian Gulf. His interest was piqued. Then, while stationed in Basra in what had not yet become Iraq, he learned of the oil production in neighboring Persia -- now Iran -- where the first successful well in the Middle East had been drilled in.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kuwait_City_Skyline_1.jpg/1280px-Kuwait_City_Skyline_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1991/01/13/business/forum-the-incessant-lure-of-kuwait-s-oil.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg/1280px-USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: WAR IN THE GULF: The Overview; Mideast Crisis Threatens Unlikely Victim: Junk Mail; Military Contractors Struggle as Rules of the Game Change.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 1.0
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1963,
+        "month": 8
+      },
+      "stories": [
+        {
+          "headline": "KENNEDY OPPOSES QUOTAS FOR JOBS ON BASIS OF RACE; Says Education Is Greatest Need of Negroes--Doubts U.S. Can 'Repair Past' RIGHTS BILLS PRESSED Congress Urged to Act This Session--Election Year Pressure in '64 Cited Calls Education Vital KENNEDY OPPOSES RACIAL JOB QUOTA Protests Illustrate Plight",
+          "summary": "Kennedy calls educ greatest need of Negroes in redressing past grievances and improving present lot, news conf",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1963/08/21/archives/kennedy-opposes-quotas-for-jobs-on-basis-of-race-says-education-is.html"
+        },
+        {
+          "headline": "SAC HEAD DEMURS AS JOINT CHIEFS BACK A-TEST BAN; Gen. Power Urges Senate to Reject Pact as Not Being in Best U.S. Interest LEMAY HAS MISGIVINGS Air Force Leader Says He Might Have Fought Accord Had It Not Been Signed Goldwater Protests SAC HEAD DEMURS ON TEST BAN PACT Marines' Chief Decisive Wants Tests Continued Differ With LeMay Indicate No Pressure Had No Objection Humphrey Protests New Group Fights Treaty",
+          "summary": "Cs/S LeMay, Wheeler, McDonald and Shoup urge test ban treaty ratification but LeMay says he would not have backed it had it not already been signed, Foreign Relations Com; illus; all deny Adm pressure in decision; differ on degree of consultation by Adm; LeMay concedes he knew of treaty before signing and did not object; Fulbright repts LeMay, in later testimony, gives treaty more support; says 'heavy majority' of 9 heads of unified commands back treaty; SAC comdr Gen Power urges Sen reject treaty, Stennis subcom; illus; Goldwater suggests that without inspection USSR could encourage or participate in Chinese tests without detection, Sen s; Humphrey, defending US detection system, charges Goldwater, by putting up 'straw men,' does nation disservice",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1963/08/20/archives/sac-head-demurs-as-joint-chiefs-back-atest-ban-gen-power-urges.html"
+        },
+        {
+          "headline": "RAILS AND UNIONS ACCEPT PROPOSAL FOR ARBITRATION; Agree to Wirtz Plan on Two Main Issues, Crew Size and Job Reduction TALKS STILL 'CRITICAL' Secretary Says Decision on Concrete Steps Remains  Meeting Today Set Interpretation a Problem RAILS AND UNIONS ACCEPT PROPOSAL Wirtz Issues Report Unions Note Acceptance Size of Board Omitted Rail Stocks Rise",
+          "summary": "rrs and unions agree in principle to Wirtz plan to submit 2 major issues, job-cutting procedures and crew size, to binding arbitration; differ on how to apply principle; Wirtz holds talks still critical; says 'what to arbitrate remains serious problem'; mgt, union reprs comment on acceptance; rail stocks rise in anticipation of favorable settlement",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg/1280px-Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1963/08/17/archives/rails-and-unions-accept-proposal-for-arbitration-agree-to-wirtz.html"
+        },
+        {
+          "headline": "ANTI-U.S. FEELING RISES IN VIETNAM AS UNREST GROWS; Nhu's Power in Regime Gains --Harder Line Toward Washington Is Feared 30 DEATHS REPORTED Troops Arrest Professors and May Seize Students to Avert a Rebellion Killing at Hue Indicated Regime Accuses Reds Anti-American Feeling Grows in Vietnam After Regime Acts Against Buddhists SAIGON STUDENTS REPORTED UNEASY Humiliation of U.S. Citizens Continues as Nhu Gains Power in Government Mrs. Nhu Exuberant Humiliations Continue Lodge Sees Two Buddhists",
+          "summary": "Dean of med faculty Dr Pham Bieu Tam arrested during pol crisis",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1963/08/24/archives/antius-feeling-rises-in-vietnam-as-unrest-grows-nhus-power-in.html"
+        }
+      ],
+      "reveal_image": null,
+      "blurb": "Among the month's major headlines: KENNEDY OPPOSES QUOTAS FOR JOBS ON BASIS OF RACE; SAC HEAD DEMURS AS JOINT CHIEFS BACK A-TEST BAN; RAILS AND UNIONS ACCEPT PROPOSAL FOR ARBITRATION.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.505
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1955,
+        "month": 12
+      },
+      "stories": [
+        {
+          "headline": "SECONDARY PICKET UPHELD BY COURT; U. S. Appeals Bench Permits Boycott of Consumers and of Farmed-Out Work",
+          "summary": "US Appeals Ct rules union may picket consumers using services provided by a struck employer and ind cos doing 'farmed-out' struck work of employer, Royal Typewriter case; definition of secondary boycott under Taft-Hartley law seen revised",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Thurgood-marshall-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1955/12/28/archives/secondary-picket-upheld-by-court-u-s-appeals-bench-permits-boycott.html"
+        },
+        {
+          "headline": "City Joins Bank to Assure A New Downtown Center; Title 1 Housing foe 750 Middle-Income Families Added to Chase Manhattan's $75,000,000 Plaza Development Sweeping' Plan for Improvements in Lower Manhattan 'Includes Large Middle-Income Housing Project City Joins Chase Manhattan Bank To Assure Big Downtown Center",
+          "summary": "Wagner, Jack rept Title I middle-income project planned, Whitehall, Water and South Sts and Coenties Slip; illus; sketch; map",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/UCB_Miscellaneous_Symbols_Supplement.png/1280px-UCB_Miscellaneous_Symbols_Supplement.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1955/12/07/archives/city-joins-bank-to-assure-a-new-downtown-center-title-1-housing-foe.html"
+        },
+        {
+          "headline": "15-CENT BUS FARE ON PRIVATE LINES APPROVED BY CITY; Increases for 8 Companies Attacked by Klein at a 6-Hour Public Hearing COUNCIL PAY IS RAISED Sharkey and Isaacs Receive Salary Advances, Others $2,000 More for Costs 15-Cent Fare, Effective Sunday, Approved on 8 Private Bus Lines",
+          "summary": "The Board of Estimate unanimously approved yesterday a 15-cent fare on the eight privately operated bus lines in Manhattan, Queens and the Bronx.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg/1280px-Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1955/12/30/archives/15cent-bus-fare-on-private-lines-approved-by-city-increases-for-8.html"
+        },
+        {
+          "headline": "U. S. ASKS PRIORITY FOR AERIAL CHECK IN U. N. ARMS TALKS; Western Resolution Proposes Assembly Stress Program Offered by Eisenhower 5-POWER PARLEY URGED American Exhibit Employed to Show the Practicability of Inspection by Planes U. S. Asks the U. N. Give Priority To Eisenhower Idea in Arms Talk",
+          "summary": "US, GB, France, Canada ask Assembly recommend priority for Eisenhower plan in future discussions, resolution to com; ask subcom talks resume; urge instituting steps such as Eisenhower, Bulganin plans pending gen accord; urge study of Eden, Faure plans; Nutting presents resolution; chides Kuznetsov for making much of USSR relinquishing some bases; asks more evidence of good faith; US opens exhibit, NYC, to show feasibility of aerial inspection; illus; Lodge guides UN diplomats including Sobolev; says US or USSR could be completely surveyed in 6 mos",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Midtown_Manhattan_Skyline_004_%28cropped%29.jpg/1280px-Midtown_Manhattan_Skyline_004_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1955/12/03/archives/u-s-asks-priority-for-aerial-check-in-u-n-arms-talks-western.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Thurgood-marshall-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: SECONDARY PICKET UPHELD BY COURT; City Joins Bank to Assure A New Downtown Center; 15-CENT BUS FARE ON PRIVATE LINES APPROVED BY CITY.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.588
+      }
+    }
+  ]
+}
