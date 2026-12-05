@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T13:13:03.284181+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 2008,
+        "month": 9
+      },
+      "stories": [
+        {
+          "headline": "Talks Implode During a Day of Chaos; Fate of Bailout Plan Remains Unresolved",
+          "summary": "Partisan presidential politics seemed to trample what had been exceedingly delicate Congressional negotiations over the $700 billion bailout package.",
+          "image": "https://static01.nyt.com/images/2008/09/25/business/26abush4_600.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2008/09/26/business/26bailout.html"
+        },
+        {
+          "headline": "A.I.G. Is Still Profitable, With a Wide Array of Enterprises",
+          "summary": "The great assortment of assets at the American International Group reflects the determination of Maurice R. Greenberg, the man who built A.I.G. into an empire spanning the globe.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stocks_%26_Bonds.jpg/1280px-Stocks_%26_Bonds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2008/09/17/business/17aig.html"
+        },
+        {
+          "headline": "Savings and Loan Crisis May Be Guide for Bank Bailout",
+          "summary": "The Resolution Trust Corporation, which helped to sort out the S.&L. debacle, found itself dealing with people trying to game the system to their financial advantage.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/London.bankofengland.arp.jpg/1280px-London.bankofengland.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2008/09/29/business/29rtc.html"
+        },
+        {
+          "headline": "Dubious Claims in Obama’s Ads Against McCain, Despite Vow of Truth",
+          "summary": "Despite a vow of truth, Barack Obama’s latest ads match the misleading nature of some of John McCain’s spots.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dmitry_Medvedev_official_large_photo_-5.jpg/1280px-Dmitry_Medvedev_official_large_photo_-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2008/09/26/us/politics/26ads.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2008/09/25/business/26abush4_600.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Talks Implode During a Day of Chaos; A.I.G. Is Still Profitable, With a Wide Array of Enterprises; Savings and Loan Crisis May Be Guide for Bank Bailout.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.489
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 2013,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "2nd Bombing Suspect Caught After Frenzied Hunt Paralyzes Boston",
+          "summary": "The teenage suspect in the Boston Marathon bombings, Dzhokhar A. Tsarnaev, was taken into custody in Watertown, Mass., after a search that left his brother dead and the Boston area virtually shut down.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg/1280px-US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2013/04/20/us/boston-marathon-bombings.html"
+        },
+        {
+          "headline": "From Wrinkles to Rap, a Rock Award’s Shifting Cast ",
+          "summary": "Randy Newman, Public Enemy and Quincy Jones were among the honorees Thursday night at the Rock and Roll Hall of Fame’s induction ceremony in Los Angeles.",
+          "image": "https://static01.nyt.com/images/2013/04/20/arts/20INDUCTION/20INDUCTION-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2013/04/20/arts/music/rock-hall-of-fame-embraces-randy-newman-public-enemy-and-others.html"
+        },
+        {
+          "headline": "In Gun Bill Defeat, a President’s Distaste for Twisting Arms",
+          "summary": "The White House defended President Obama’s efforts on gun violence, but he has long struggled to master his relationship with Congress.",
+          "image": "https://static01.nyt.com/images/2013/04/23/us/jp23OBAMA1/jp23OBAMA1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2013/04/23/us/politics/in-gun-bill-defeat-a-president-who-hesitates-to-twist-arms.html"
+        },
+        {
+          "headline": "Same Story, Different Screens: A Video Game That’s Also a Series",
+          "summary": "The video game Defiance and the television series of the same title were created in a collaboration between the Syfy network and Trion Worlds, a gaming company.",
+          "image": "https://static01.nyt.com/images/2013/04/09/arts/defiance1/defiance1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2013/04/09/arts/video-games/defiance-both-a-tv-series-and-a-video-game.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg/1280px-US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: 2nd Bombing Suspect Caught After Frenzied Hunt Paralyzes Boston; From Wrinkles to Rap, a Rock Award’s Shifting Cast; In Gun Bill Defeat, a President’s Distaste for Twisting Arms.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.893
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1998,
+        "month": 12
+      },
+      "stories": [
+        {
+          "headline": "DEBATE ON IMPEACHMENT BEGINS AS LAWYERS MAKE FINAL PLEAS; PANEL'S FIRST VOTE LIKELY TODAY",
+          "summary": "House Judiciary Com begins debating four articles of impeachment after Republican and Democratic lawyers make their final arguments over Pres Clinton's fate, marshaling videotapes, words of nation's founders and competing views of the evidence; Speaker Newt Gingrich instructs lame-duck Congress to be ready to return next week; sets next Thursday,, as day that House could begin considering impeachment; it would be only the second time in nation's history that House had been called upon to take such a vote; 37-member panel plans to vote on Friday and Saturday whether to charge Clinton with two counts of perjury and with obstruction of justice and abuse of power; Republicans say it is certain that committee will recommend Clinton's removal from office; photos of Republican counsel David P Schippers and Democratic counsel Abbe D Lowell (L)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Senate_in_session.jpg/1280px-Senate_in_session.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1998/12/11/us/testing-president-hearings-debate-impeachment-begins-lawyers-make-final-pleas.html"
+        },
+        {
+          "headline": "A Writer With an Ear for the Melody of Peasant Speech; The New Nobel Prize Winner Jose Saramago Trains an Outsider's Irony on Time, Faith and History",
+          "summary": "Interview with Jose Saramago of Portugal, new Nobel laureate in literature; photo (M)",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1998/12/03/books/writer-with-ear-for-melody-peasant-speech-new-nobel-prize-winner-jose-saramago.html"
+        },
+        {
+          "headline": "The Nation: Battles Joined -- A Country at War, Both Abroad and at Home; Behind the Urge to Impeach",
+          "summary": "Republican motivation for pursuing impeachment of Pres Clinton, in face of considerable evidence that American public is firmly in his corner, discussed; photo; polls obscure depth of Republican anger, tepidness of nation's support for Clinton and, most of all, that fact that when it comes to Congress, all politics really is local (S)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/1280px-Bill_Clinton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1998/12/20/weekinreview/nation-battles-joined-country-war-both-abroad-home-behind-urge-impeach.html"
+        },
+        {
+          "headline": "Government Scandal: No Stranger in Brookhaven; Extortion Charges Are Latest on a Long List",
+          "summary": "Few suburban towns have been touched by scandal as often as Brookhaven, NY, where patronage and payoffs seem as much part of landscape as subdivisions and strip malls; town has grown from population of 44,000 in to 435,000 in; in every decade since 's, growth has been accompanied by brazen instances of graft by town officials; Suffolk County Republican leader John Powell, in latest scandal, was arrested on on Federal charges that he had extorted money from trash haulers seeking access to town dump; map; photos (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Immanuel_Kant_portrait_c1790.jpg/1280px-Immanuel_Kant_portrait_c1790.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1998/12/16/nyregion/government-scandal-no-stranger-brookhaven-extortion-charges-are-latest-long-list.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Senate_in_session.jpg/1280px-Senate_in_session.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: DEBATE ON IMPEACHMENT BEGINS AS LAWYERS MAKE FINAL PLEAS; A Writer With an Ear for the Melody of Peasant Speech; The Nation: Battles Joined -- A Country at War, Both Abroad and at Home.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.92
+      }
+    }
+  ]
+}
