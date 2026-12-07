@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T15:04:08.610564+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 2012,
+        "month": 10
+      },
+      "stories": [
+        {
+          "headline": "Panicked Evacuations Mix With Nonchalance in Hurricane Sandy’s Path",
+          "summary": "In New York City, with memories of last year’s less-than-ferocious Hurricane Irene still fresh, some skeptical residents simply would not move.",
+          "image": "https://static01.nyt.com/images/2012/10/29/nyregion/EVAC1/EVAC1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2012/10/29/nyregion/panicked-evacuations-mix-with-nonchalance-in-hurricane-sandys-path.html"
+        },
+        {
+          "headline": "Voters Give Romney Better Grades for Leadership, Polls in 3 States Find",
+          "summary": "Mitt Romney is seen by more voters as a strong leader after his debate performance last week, but positive economic news appears to have buffered President Obama.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Fran%C3%A7ois_Hollande_-_Janvier_2012_%28cropped%29_for_ITN.jpg/1280px-Fran%C3%A7ois_Hollande_-_Janvier_2012_%28cropped%29_for_ITN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2012/10/11/us/politics/voters-give-mitt-romney-better-leadership-grades-polls-find.html"
+        },
+        {
+          "headline": "Suspect in Libya Attack, in Plain Sight, Scoffs at U.S.",
+          "summary": "Days after President Obama vowed to apprehend those behind the attack on American diplomats, a suspected ringleader spent an evening at a luxury hotel full of journalists.",
+          "image": "https://static01.nyt.com/images/2012/10/19/world/benghazi/benghazi-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2012/10/19/world/africa/suspect-in-benghazi-attack-scoffs-at-us.html"
+        },
+        {
+          "headline": "Utah Mayor Hopes Star Turn, and Romney’s Star Power, Lift Her to the House",
+          "summary": "Mia Love would be the first black Republican woman in the House, but she says the only history she wants to make is “getting our country on track.”",
+          "image": "https://static01.nyt.com/images/2012/10/31/us/LOVE/LOVE-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2012/10/31/us/politics/mia-love-mayor-in-utah-seeks-path-to-congress.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2012/10/29/nyregion/EVAC1/EVAC1-superJumbo.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Panicked Evacuations Mix With Nonchalance in Hurricane Sandy’s Path; Voters Give Romney Better Grades for Leadership, Polls in 3 States Find; Suspect in Libya Attack, in Plain Sight, Scoffs at U.S..",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.885
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1968,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "EVENTS DEFERRED AS CITY'S GESTURE; Baseball Opener Put Off -- Easter Shoppers Stroll as Fragile Calm Remains Sports Events Here Are Postponed and Museums Close in Honor of Dr. King SCHOOLS TO HOLD MEMORIAL RITES City Continues Its Efforts to Restrain Disturbances -- Shoppers Are Busy",
+          "summary": "R Adler on drive-in theaters",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Manatvs_gelegen_op_de_Noot_Riuier.jpg/1280px-Manatvs_gelegen_op_de_Noot_Riuier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1968/04/07/archives/events-deferred-as-citys-gesture-baseball-opener-put-off-easter.html"
+        },
+        {
+          "headline": "Negro Expatriates Finding Wide Opportunity in Asia; Armed Forces and Companies Working for U.S. Offer Training, Mobility and Chance at a Life of Equality Negro Expatriates, Military and Civilian, Find Wide Range of Opportunity in Asia MOBILITY OF LIFE ADDS TO THE LURE Many Call Treatment They Receive Close to Ideal of Complete Equality",
+          "summary": "Negroes in and out of army find wide opportunity; roles and opinions of several Negroes discussed; how Negro is treated noted; illus",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1968/04/30/archives/negro-expatriates-finding-wide-opportunity-in-asia-armed-forces-and.html"
+        },
+        {
+          "headline": "MORE SOLDIERS SENT TO CONTROL WASHINGTON AND CHICAGO RIOTS;; 5,000 Troops Are Flown To Chicago for Riot Duty 5,000 U.S. Troops Sent as Chicago Riots Spread; Death Toll Is 9, and 300 Are Hurt A YOUTH CURFEW ORDERED BY DALEY 7,500 Guard Troops Help to Patrol the City -800 Persons Seized",
+          "summary": "Gov Wallace sends 700 Natl Guard troops to campus to free Foster and trustees who were locked in bldg by students protesting trustees failure to grant certain student demands",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_Negro_%28Book_Cover%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1968/04/07/archives/more-soldiers-sent-to-control-washington-and-chicago-riots-5000.html"
+        },
+        {
+          "headline": "HUMPHREY URGES 'BRIDGES' TO CHINA IN QUEST OF PEACE; Avoids His Usual Defense of Vietnam War to Emphasize Need for 'Open Doors' HUMPHREY URGES 'BRIDGES' TO CHINA",
+          "summary": "Vice Pres Humphrey urges concentrating on 'arts of peace,' s, Overseas Press Club, discussing foreign policy in gen; does not pull away from Johnson Adm record but appears to be starting to rebuild own identity in foreign affairs following Johnson announcement he will not seek re-election; says he thinks he will seek Dem nomination for Pres; replies to Fulbright charge of abuse of natl power",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Nixon_30-0316a_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1968/04/23/archives/humphrey-urges-bridges-to-china-in-quest-of-peace-avoids-his-usual.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Manatvs_gelegen_op_de_Noot_Riuier.jpg/1280px-Manatvs_gelegen_op_de_Noot_Riuier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: EVENTS DEFERRED AS CITY'S GESTURE; Negro Expatriates Finding Wide Opportunity in Asia; MORE SOLDIERS SENT TO CONTROL WASHINGTON AND CHICAGO RIOTS.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.596
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 2000,
+        "month": 11
+      },
+      "stories": [
+        {
+          "headline": "GORE ASKS PUBLIC FOR PATIENCE; BUSH STARTS TRANSITION MOVES; ADMINISTRATION WITHHOLDS AID",
+          "summary": "Gov George W Bush presses forward with transition plans while Vice Pres Al Gore pleads in nationwide address for public patience while he contests award of Florida's 25 decisive electoral votes to Bush; Gore says he is not engaged in struggle for power, but in effort to preserve democracy itself; says challenge is to ensure that every American has change to register choice in one closest presidential races in American history; says fair count of Florida vote would provide him with more than enough votes to defeat Bush; blames series of lawsuits by Republicans and 'organized intimidation' of local canvassing officials for delay in reaching full count; Bush running mate and transition director Dick Cheney sharply criticizes Gore and White House for refusing to authorize public money and government office space for Bush transition; says administration has duty to honor certified results of Florida election; says Gore's obstinacy is getting in way of peaceful transfer of power; Florida Gov Jeb Bush signs document officially certifying brother as winner of state's 25 electoral votes; senior Republicans in Congress begin referring to Bush as president-elect; photos (M)",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_the_Public_Universal_Friend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2000/11/28/us/contesting-vote-overview-gore-asks-public-for-patience-bush-starts-transition.html"
+        },
+        {
+          "headline": "Ideas & Trends: Vacancy; Stunning Estate, 130-plus Rms., 18 Acres, Rose Garden. Available.",
+          "summary": "Assessment of brutal post-election clash between Democrats and Republicans over unresolved presidential election; photo (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Vladimir_Putin_taking_the_Presidential_Oath%2C_7_May_2000_%28cropped_3x4%29.jpg/1280px-Vladimir_Putin_taking_the_Presidential_Oath%2C_7_May_2000_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2000/11/12/weekinreview/ideas-trends-vacancy-stunning-estate-130-plus-rms-18-acres-rose-garden-available.html"
+        },
+        {
+          "headline": "Will Nasdaq's Fall Haunt the Democrats?",
+          "summary": "Gretchen Morgenson column on negative impact of falling Nasdaq stock prices on Vice Pres Al Gore's presidential campaign; notes analysts expect Gore victory would do little for stock prices, while victory by Gov George W Bush would likely boost prices; graph of drop in Nasdaq stocks (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/1280px-George-W-Bush.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2000/11/05/business/market-watch-will-nasdaq-s-fall-haunt-the-democrats.html"
+        },
+        {
+          "headline": "Entering Last Act, Senate Rivals Stick to the Script; Mrs. Clinton Preaches to the Party Faithful",
+          "summary": "Hillary Rodham Clinton moves to close out campaign for US Senate from New York by urging black parishioners in New York City to support her; makes appearances at seven churches in seven-hour period; implores churchgoers to vote Democratic, linking herself to husband and Vice Pres Al Gore at every turn; photos (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Al_Gore%2C_Vice_President_of_the_United_States%2C_official_portrait_1994.jpg/1280px-Al_Gore%2C_Vice_President_of_the_United_States%2C_official_portrait_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2000/11/06/nyregion/entering-last-act-senate-rivals-stick-script-mrs-clinton-preaches-party-faithful.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_the_Public_Universal_Friend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: GORE ASKS PUBLIC FOR PATIENCE; Ideas & Trends: Vacancy; Will Nasdaq's Fall Haunt the Democrats?.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.89
+      }
+    }
+  ]
+}
