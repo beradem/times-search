@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T17:50:32.166957+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1911,
+        "month": 3
+      },
+      "stories": [
+        {
+          "headline": "141 MEN AND GIRLS DIE IN WAIST FACTORY FIRE; TRAPPED HIGH UP IN WASHINGTON PLACE BUILDING; STREET STREWN WITH BODIES; PILES OF DEAD INSIDE; The Flames Spread with Deadly Rapidity Through Flimsy Material Used in the Factory.",
+          "summary": "fire cause unknown",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1911/03/26/archives/141-men-and-girls-die-in-waist-factory-fire-trapped-high-up-in.html"
+        },
+        {
+          "headline": "20,000 TROOPS AND TWO NAVAL DIVISIONS TO MOBILIZE NEAR MEXICAN BORDER; Fourth of United States Army Ordered to Concentrate in Texas and Southern California. REGIMENTS ALREADY MOVING Cruiser Division of Atlantic Fleet to Proceed to Gulf -- Pacific Fleet Held Ready. 2,000 MARINES ASSEMBLING Washington Explains It as Mobilization Test and Joint Army and Navy War Game. INTERVENTION TALK FOLLOWS Disorders in Mexico Have Caused Large British Interests to Claim Protection. FALSE RUMORS ABOUT DIAZ Washington and Mexican Authorities Deny That Aged President Is in Worse Health. GEN. CARTER HEADS FORCE Commanded in Philippines and Is Now Gen. Wood's Assistant as Chief of Staff.",
+          "summary": "US orders 20,000 troops, 2 naval divs to Tex and southern Calif near Mex border for mobilization tests; commanded by Maj Gen Carter; Taft and Maj Gen Wood comment; text of White House announcement; some see order as potential interference; Brit interests in Mex to seek US protection if Brit Govt unable to act under restraints of Monroe Doctrine; Mex and US officials deny repts of Diaz illness",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/1280px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1911/03/08/archives/20000-troops-and-two-naval-divisions-to-mobilize-near-mexican.html"
+        },
+        {
+          "headline": "SEEKS FRAUD NOTES IN CARNEGIE TRUST; Whitman Is Investigating Story That Names of Dead Men and Fictitious Persons Were Used.",
+          "summary": "Whitman probes rept of fraudulent notes; Rollins '10 lrs to Banks Supt and to Cummins group explaining his assn with co revealed; lrs texts",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Andrew_Carnegie%2C_by_Theodore_Marceau_%28cropped%29_%282%29.jpg/1280px-Andrew_Carnegie%2C_by_Theodore_Marceau_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1911/03/24/archives/seeks-fraud-notes-in-carnegie-trust-whitman-is-investigating-story.html"
+        },
+        {
+          "headline": "WON'T WITHDRAW, DECLARES SHEEHAN; Onus Is on the Party to Release His Supporters from Their Caucus Obligations, He Says. MUST RETIRE, IS OUTLOOK Murphy Said to Have Enough Votes for Cohalan -- Osborne Sees Trap for Insurgents in To-day's Caucus. WON'T WITHDRAW, DECLARES SHEEHAN",
+          "summary": "Sheehan refuses to withdraw, open lr to Dem Legislators; text; Osborne says caucus is Tammany plot to trap insurgents; Roosevelt sees insurgents refusing to enter caucus",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chuck_Schumer_official_photo_%28cropped_2%29.jpg/1280px-Chuck_Schumer_official_photo_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1911/03/27/archives/wont-withdraw-declares-sheehan-onus-is-on-the-party-to-release-his.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: 141 MEN AND GIRLS DIE IN WAIST FACTORY FIRE; 20,000 TROOPS AND TWO NAVAL DIVISIONS TO MOBILIZE NEAR MEXICAN BORDER; SEEKS FRAUD NOTES IN CARNEGIE TRUST.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.352
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1898,
+        "month": 2
+      },
+      "stories": [
+        {
+          "headline": "CAPT. SIGSBEE'S NARRATIVE; The Maine's Commander Knew His Ship Was Gone as Soon as He Heard the Explosion. GOOD DISCIPLINE PREVAILED Survivors Gathered on the Poop and the Captain Directed the Work of Rescue -- The Ship Was Ready for Attack.",
+          "summary": "HAVANA,. -- Capt. C. D. Sigsbee of the battleship Maine, in an interview to-day described the explosion in detail. He said:...",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/USS_Constitution_fires_a_17-gun_salute.jpg/1280px-USS_Constitution_fires_a_17-gun_salute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1898/02/20/archives/capt-sigsbees-narrative-the-maines-commander-knew-his-ship-was-gone.html"
+        },
+        {
+          "headline": "THE MAINE BLOWN UP; Terrible Explosion on Board the United States Battleship in Havana Harbor. MANY PERSONS KILLED AND WOUNDED. All the Boats of the Spanish Cruiser Alfonso XII. Assisting in the Work of Relief. None of the Wounded Men Able to Give Any Explanation of the Cause of the Disaster.",
+          "summary": "Explosion",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1898/02/16/archives/the-maine-blown-up-terrible-explosion-on-board-the-united-states.html"
+        },
+        {
+          "headline": "MINISTER DE LOME IS OUT; His Resignation Promptly Accepted by the Spanish Cabinet, but the Press Is Embittered. METHODS OF CUBANS RESENTED The Incident Expected in Diplomatic Circles to Have an Important Bearing on Cuban Affairs -- Gen. Woodford Guarded.",
+          "summary": "President McKinley's Cuban Policy Criticised in Letter to Don J. Canalejas",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/1_toledo_spain_evening_sunset_2014_DXR_edit.jpg/1280px-1_toledo_spain_evening_sunset_2014_DXR_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1898/02/11/archives/minister-de-lome-is-out-his-resignation-promptly-accepted-by-the.html"
+        },
+        {
+          "headline": "CUBAN AUTONOMIST REGIME; Jose Maria Galvez, President of the Cabinet, Discusses Its Programme. REPORT OF A CRISIS DENIED Peace Will Come, He Declares, by the Combined Action of Arms and Politics -- No Negotiations with the Insurgents.",
+          "summary": "Cabinet; Programme Outlined by President Galvez",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Cuba_Gooding_Jr_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1898/02/07/archives/cuban-autonomist-regime-jose-maria-galvez-president-of-the-cabinet.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/USS_Constitution_fires_a_17-gun_salute.jpg/1280px-USS_Constitution_fires_a_17-gun_salute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: CAPT. SIGSBEE'S NARRATIVE; THE MAINE BLOWN UP; MINISTER DE LOME IS OUT.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.158
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1883,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "MRS. ROEBLING'S SKILL.; HOW THE WIFE OF THE BROOKLYN BRIDGE ENGINEER HAS ASSISTED HER HUSBAND.",
+          "summary": "",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/1280px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1883/05/23/archives/mrs-roeblings-skill-how-the-wife-of-the-brooklyn-bridge-engineer.html"
+        },
+        {
+          "headline": "PROMISE OF THE WEST.; OHIO. THE WHEAT YIELD ESTIMATED AT FROM 80 TO 85 PER CENT. OF AN AVERAGE. INDIANA. MUCH WHEAT WINTER-KILLED BUT AN AVERAGE CORN CROP EXPECTED. ILLINOIS. A POOR WHEAT YIELD FEARED, BUT A GOOD CROP OF CORN EXPECTED. MICHIGAN. MUCH LESS WHEAT THAN LAST YEAR BUT MORE FRUIT. MINNESOTA. MORE CORN AND LESS WHEAT EXPECTED-- THE PRESENT CONDITIONS GOOD. IOWA. WHEAT PROSPECTS ABOUT AVERAGE, OATS VERY PROMISING, AND CORN POOR. KANSAS. EVERY INDICATION OF LARGER YIELDS OF WHEAT AND CORN. NEBRASKA. THE CORN ACREAGE LARGELY INCREASED AND LESS WHEAT. DAKOTA. THE GRAIN ACREAGE GREATLY INCREASED, WITH FINE PROSPECTS OF A BIG CROP. COLORADO. ANTICIPATING AN INCREASE OF TWENTY PER CENT. IN ALL CROPS. WYOMING. AS MANY CATTLE FOR MARKET AS LAST YEAR BUT LARGE LOSSES OF SHEEP. MISSOURI. CROP PROSPECTS ONLY FAIR, BUT HELPED MUCH BY LATE RAINS. ARKANSAS. GRAIN AND COTTON DOING WELL, WITH FAVORABLE PROSPECTS.",
+          "summary": "",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/DaveyVonBohlen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1883/05/21/archives/promise-of-the-west-ohio-the-wheat-yield-estimated-at-from-80-to-85.html"
+        },
+        {
+          "headline": "A FLOOD OF BILLS.; THE HARBOR-MASTERS BILL PASSED--A SOP TO WORKING MEN--THE SURROGATES BILL KILLED.",
+          "summary": "ALBANY,.--The tidal wave Legislature of adjourned sine die at 7 o'clock this evening. It disappears from public view leaving behind it a record fully justifying the old saying that the Democracy is unable to bear prosperity. Its closing hours were signalized by a clashing of the Tammany and Tilden factions in the Senate. All the old bitterness has been revived.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Le_d%C3%A9luge_-_mus%C3%A9e_de_beaux_arts_de_Nantes_20091017.jpg/1280px-Le_d%C3%A9luge_-_mus%C3%A9e_de_beaux_arts_de_Nantes_20091017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1883/05/05/archives/a-flood-of-bills-the-harbormasters-bill-passeda-sop-to-working.html"
+        },
+        {
+          "headline": "INCIDENTS OF THE GREAT DAY.; ON THE RED STAIRCASE--AGAINST FURTHER CONQUEST--TOASTS AT THE BANQUET.",
+          "summary": "MOSCOW,.--After the Emperor and Empress had prayed to-day in the Cathedral of Michael the Archangel, they were escorted to the palace by a procession which presented even a more splendid sight than that which escorted them to the cathedral, being now, augmented by the gorgeous state carriages of the imperial family.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1883/05/28/archives/incidents-of-the-great-day-on-the-red-staircaseagainst-further.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/1280px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: MRS. ROEBLING'S SKILL.; PROMISE OF THE WEST.; A FLOOD OF BILLS..",
+      "ranking": {
+        "mode": "headline-richness",
+        "keyword_coverage": 0.0
+      }
+    }
+  ]
+}
