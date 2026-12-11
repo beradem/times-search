@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:44:05.143694+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 2009,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "Rearranging the Tables in Washington: Can Obama’s Coattails Reach to Restaurants?",
+          "summary": "Washington restaurateurs see rays of hope emanating from President-elect Barack Obama’s status as a frequent restaurant-goer.",
+          "image": "https://static01.nyt.com/images/2009/01/13/dining/14power_75.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2009/01/14/dining/14power.html"
+        },
+        {
+          "headline": "Citigroup Plans to Split Itself Up, Taking Apart the Financial Supermarket",
+          "summary": "Citigroup is moving to dismantle large parts of its troubled financial empire, undoing the landmark merger that created the company a decade ago.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Subprime_mortgage_originations%2C_1996-2008.GIF?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2009/01/14/business/14citi.html"
+        },
+        {
+          "headline": "A Plan to Jump-Start Economy With No Instruction Manual",
+          "summary": "Economists say it is unclear whether President-elect Barack Obama’s stimulus package is big enough and whether it would provide the most bang for the buck.",
+          "image": "https://static01.nyt.com/images/2009/01/10/us/10stimulus01-600.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2009/01/10/washington/10stimulus.html"
+        },
+        {
+          "headline": "Contradictions in China, and the Rise of a Billionaire Family",
+          "summary": "The story of Liu Yongxing — a former factory worker who is now listed by Forbes as the wealthiest person in China — is a peek into the changes facing China.",
+          "image": "https://static01.nyt.com/images/2009/01/02/business/02yuan01-75.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2009/01/02/business/worldbusiness/02yuan.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2009/01/13/dining/14power_75.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Rearranging the Tables in Washington: Can Obama’s Coattails Reach to Restaurants?; Citigroup Plans to Split Itself Up, Taking Apart the Financial Supermarket; A Plan to Jump-Start Economy With No Instruction Manual.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.489
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1972,
+        "month": 6
+      },
+      "stories": [
+        {
+          "headline": "Bugging Is No Joke",
+          "summary": "ed scores White House press sec Ziegler's flip dismissal of attempted bugging of Dem Natl hq as ‘3d‐rate burglary’ unworthy of comment; sees Dem Natl Com's suit against Com to Re‐Elect the Pres smacking of election yr partisanship; urges thorough FBI investigation",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Joke_-_phone_books_in_doorway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1972/06/22/archives/bugging-is-no-joke.html"
+        },
+        {
+          "headline": "Army's Secret Inquiry Charges 43 Mylai Failures to Top Officers",
+          "summary": "play revd by H Green",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1972/06/04/archives/armys-secret-inquiry-charges-43-mylai-failures-to-top-officers-43.html"
+        },
+        {
+          "headline": "Democratic Convention Reform: More Blacks, Women and Youth",
+          "summary": "NY Times computer survey of initial 1/3 of delegates chosen for '72 Dem Natl Conv reveals that proportion of women is running at 3 times level of '68, that proportion of blacks is nearly double and proportion of other minorities is higher but that conv's composition as whole will fall short of reform guidlines estab by party; survey covers 1,034 delegates selected in 21 states and Washington, DC",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1972/06/03/archives/democratic-convention-reform-more-blacks-women-and-youth-democrats.html"
+        },
+        {
+          "headline": "Oppose Majority Ruling on Ground It Is Move for Racial Balance",
+          "summary": "US Sup Ct agrees on to uphold Fed Dist Ct decision that Emporia, Va, cannot secede from Greensville County because it would impede desegregation efforts; decision breaks long‐standing unanimity of Ct on desegregation when Nixon's 4 Ct nominees dissent against what they call effort to require racial balance rather than desegregation; dissent is 1st from Sup Ct ruling on integration since historic ‘54 ruling outlawing segregation; in companion case, Nixon appointees join majority in barring Scotland Neck, NC, from seceding from Halifax County under similar circumstances; school officials in both cases assert that result of secession would be more segregation, because increase of blacks over whites would cause whites to flee pss; all Justices agree that this is not acceptable reason for avoiding desegregation efforts; dissenting Justices are Chief Justice Burger and Justices Blackmun, Powell and Rehnquist",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wallgame_ethon_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1972/06/23/archives/oppose-majority-ruling-on-ground-it-is-move-for-racial-balance-4.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Joke_-_phone_books_in_doorway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: Bugging Is No Joke; Army's Secret Inquiry Charges 43 Mylai Failures to Top Officers; Democratic Convention Reform: More Blacks, Women and Youth.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.772
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 2017,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "Trump Received Unsubstantiated Report That Russia Had Damaging Information About Him",
+          "summary": "The material was considered so potentially explosive that the intelligence agencies decided that the president and the president-elect needed to be told and that the agencies were actively investigating it.",
+          "image": "https://static01.nyt.com/images/2017/01/11/us/11intel/11intel-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/10/us/politics/donald-trump-russia-intelligence.html"
+        },
+        {
+          "headline": "Workers Say Andrew Puzder Is ‘Not the One to Protect’ Them, but He’s Been Chosen To",
+          "summary": "Donald J. Trump’s pick for labor secretary may soon be tasked with enforcing the very rules his company has been accused of violating.",
+          "image": "https://static01.nyt.com/images/2017/01/13/us/13PUZDER-3/13PUZDER-3-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/15/us/politics/andrew-puzder-labor-secretary.html"
+        },
+        {
+          "headline": "Megyn Kelly’s Jump to NBC From Fox News Will Test Her, and the Networks",
+          "summary": "Ms. Kelly’s departure from Fox News will test her ability to connect with a broader audience, but the most significant implications concern the larger television news industry.",
+          "image": "https://static01.nyt.com/images/2017/01/04/business/04kelly1/04kelly1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/03/business/media/megyn-kelly-nbc-fox-news.html"
+        },
+        {
+          "headline": "Comey Letter on Clinton Email Is Subject of Justice Dept. Inquiry",
+          "summary": "The department’s inspector general will look into James B. Comey’s hotly debated decision to inform Congress about a new review of the Hillary Clinton email case.",
+          "image": "https://static01.nyt.com/images/2017/01/13/us/13comey/13comey-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/12/us/politics/james-comey-fbi-inspector-general-hillary-clinton.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2017/01/11/us/11intel/11intel-superJumbo.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Trump Received Unsubstantiated Report That Russia Had Damaging Information About Him; Workers Say Andrew Puzder Is ‘Not the One to Protect’ Them, but He’s Been Chosen To; Megyn Kelly’s Jump to NBC From Fox News Will Test Her, and the Networks.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.92
+      }
+    }
+  ]
+}
