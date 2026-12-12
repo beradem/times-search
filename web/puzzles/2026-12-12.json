@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:30:08.601567+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1962,
+        "month": 10
+      },
+      "stories": [
+        {
+          "headline": "THANT OPENS TALKS WITH CASTRO ON VERIFYING MISSILES' REMOVAL; U.S. HALTS SURVEILLANCE FROM AIR; 2D MEETING TODAY Havana Reports No Accord--U.N. Calls Session 'Useful' Thant Opens Discussions With Castro on Verifying Removal of Soviet Missiles CUBANS REPORT NO AGREEMENT But U.N. Aide Says Session Is 'Very Useful'--2d Meeting Due Today",
+          "summary": "Thant in Havana; confs for over 2 hrs with Castro; Cuba repts no accord; Thant confs with Gen da Silva, Brazilian special envoy; subject not disclosed",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/PGM-19A_Jupiter_missile-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1962/10/31/archives/thant-opens-talks-with-castro-on-verifying-missiles-removal-us.html"
+        },
+        {
+          "headline": "THANT'S CUBA TALKS 'FRUITFUL'; HE WILL FLY TO HAVANA TODAY; BLOCKADE HALTED DURING TRIP; AIR CHECK GOES ON Missile Sites Watched Despite Suspension of Quarantine U.S. Suspending Blockade of Cuba for Thant's Two Day Meeting With Castro AIR SURVEILLANCE OF BASES GOES ON Naval Units Remain in Area --Gesture Viewed as Aid to U.N. Chief in Talks",
+          "summary": "illus and por",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Cuba_Gooding_Jr_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1962/10/30/archives/thants-cuba-talks-fruitful-he-will-fly-to-havana-today-blockade.html"
+        },
+        {
+          "headline": "MACMILLAN BIDS BRITAIN BECOME GUIDE OF EUROPE; Tory Party Told New Trade Group Can Be Influenced Toward a World Role NATION URGED TO GROW Premier Says Old Ways and Old Privileges Must Give Way to New Methods Too Set in Ways Common Market Hurdle MACMILLAN BIDS BRITAIN BE GUIDE Federal System Barred Spice for the Tories Political Ammunition",
+          "summary": "lack of Brit alternative to membership in Euromkt discussed; indus and trade planning has been aimed at operating under Euromkt; Commonwealth, other trade patterns already changing",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/UCB_Miscellaneous_Symbols_Supplement.png/1280px-UCB_Miscellaneous_Symbols_Supplement.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1962/10/14/archives/macmillan-bids-britain-become-guide-of-europe-tory-party-told-new.html"
+        },
+        {
+          "headline": "RECORD 3,442,410 QUALIFIED TO VOTE IN ELECTION HERE; Statewide Total Is Also Due to Set Mark for Eligibility in a Gubernatorial Year 5-DAY DRIVE ADDS 9.1% But Big Enrollment Is Not Interpreted as a Sign of Heavy Turnout at Polls Rise of 700,000 Over '58 Helped by Carry-Over RECORD 3,442,410 CAN VOTE IN CITY Size of Vote Weighed Actual Number Smaller",
+          "summary": "NYC regis, a record, seen not necessarily meaning heavy turnout",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1962/10/15/archives/record-3442410-qualified-to-vote-in-election-here-statewide-total.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/PGM-19A_Jupiter_missile-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: THANT OPENS TALKS WITH CASTRO ON VERIFYING MISSILES' REMOVAL; THANT'S CUBA TALKS 'FRUITFUL'; MACMILLAN BIDS BRITAIN BECOME GUIDE OF EUROPE.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.465
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1964,
+        "month": 7
+      },
+      "stories": [
+        {
+          "headline": "PRESIDENT SIGNS CIVIL RIGHTS BILL; BIDS ALL BACK IT; Approves Sweeping Measure 5 Hours After Passage in House by 289‐126 Vote; ASKS END OF INJUSTICE; Johnson Urges Closing of ‘Springs of Racial Poison’—Maps Enforcement",
+          "summary": "HR, 289-126, approves Sen version of civil rights Act including provisions barring discrimination in employment and union membership, Pres Johnson signs it",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg/1280px-Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1964/07/03/archives/president-signs-civil-rights-bill-bids-all-back-it-approves.html"
+        },
+        {
+          "headline": "GOLDWATER JOINS JOHNSON IN A BAN ON INCITING RACES; 2 Agree at White House Talk in Saying ‘Tension Should Be Avoided’ in Campaign; CONFER FOR 16 MINUTES; But President Declares He Will Discuss Rights Issue During Election Drive",
+          "summary": "Johnson, Goldwater agree that racial tension should be avoided in campaign, statement issued after White House meeting; text; Johnson commented on meeting at earlier press conf",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1964/07/25/archives/goldwater-joins-johnson-in-a-ban-on-inciting-races-2-agree-at-white.html"
+        },
+        {
+          "headline": "The U. S. Under the Civil Rights Act: Despite Some Bitter Resistance, Compliance Is Generally Good; NEGROES IN SOUTH TEST RIGHTS ACT; RESISTANCE LIGHT; A Steak House in Virginia and a Pool in Georgia Are Integrated Peacefully; BIRMINGHAM IS OBEYING; Chamber of Commerce Asks Compliance in Jackson—Atlanta Cafe Defiant",
+          "summary": "Negroes test act in South, encounter only scattered resistance; driven away from Atlanta restaurant by owner L Maddox with pistol and whites wielding ax handles; illus; Birmingham restaurants quietly desegregated; test avoided in St Augustine and other cities",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/The_Negro_%28Book_Cover%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1964/07/04/archives/the-u-s-under-the-civil-rights-act-despite-some-bitter-resistance.html"
+        },
+        {
+          "headline": "JOHNSON REJECTS DE GAULLE'S CALL FOR TALKS ON ASIA; Won't Put Indochina's Fate Up to a Neutrality Parley ‘Called to Ratify Terror’; TIES TO SAIGON PRAISED; President Seeks to Counter Reports of Disagreement Over Khanh's Militancy",
+          "summary": "Pres Johnson says US will take any action necessary to support freedom and independence of S Vietnam until Communists hon peace accords, news conf; suggests, without mentioning repts of discord, that there has been no misunderstanding between US and Nguyen Khanh, stresses close Nguyen Khanh-Taylor ties; in effect contradicts repts of US officials concern over S Vietnamese leaders statements",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/UCB_Miscellaneous_Symbols_Supplement.png/1280px-UCB_Miscellaneous_Symbols_Supplement.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1964/07/25/archives/johnson-rejects-de-gaulles-call-for-talks-on-asia-wont-put.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg/1280px-Civil_Rights_March_on_Washington%2C_D.C._%28Leaders_marching_from_the_Washington_Monument_to_the_Lincoln_Memorial%29_-_NARA_-_542010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: PRESIDENT SIGNS CIVIL RIGHTS BILL; GOLDWATER JOINS JOHNSON IN A BAN ON INCITING RACES; The U. S. Under the Civil Rights Act: Despite Some Bitter Resistance, Compliance Is Generally Good.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.566
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1890,
+        "month": 12
+      },
+      "stories": [
+        {
+          "headline": "A FIGHT WITH THE HOSTILES; BIG FOOT'S TREACHERY PRECIPITATES A BATTLE. CAPT. WALLACE OF THE SEVENTH CAVALRY KILLED, WITH MANY INDIANS AND SOLDIERS -- LIEUT. GARLINGTON SERIOUSLY WOUNDED.",
+          "summary": "Wounded during Indian Campaign",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Boulons_anti-sdf_sur_un_perron_%28Marseille%2C_France%29.jpg/1280px-Boulons_anti-sdf_sur_un_perron_%28Marseille%2C_France%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1890/12/30/archives/a-fight-with-the-hostiles-big-foots-treachery-precipitates-a-battle.html"
+        },
+        {
+          "headline": "PARNELL SPLITS HIS PARTY; THE MAJORITY DRIVEN FROM HIM BY HIS SELFISHNESS. JUSTIN M'CARTHY ELECTED LEADER OF HIS OPPONENTS -- THE OLD LEADER LEFT WITH A FEW ADHERENTS AND THE CONTROL OF THE MONEY. BY THE COMMERCIAL CABLE FROM OUR OWN CORRESPONDENT.",
+          "summary": "Opponents Organize under J. McCarthy's Leadership; Mr. Gladstone's Letter; Resolutions; Mr. Parnell's Views",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ireland_%28MODIS%29.jpg/1280px-Ireland_%28MODIS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1890/12/07/archives/parnell-splits-his-party-the-majority-driven-from-him-by-his.html"
+        },
+        {
+          "headline": "BIG STRIKE IN SCOTLAND; RAILROAD TRAFFIC STOPPED AND BUSINESS CHECKED. NINE THOUSAND MEN STOP WORK -- VERY FEW TRAINS RUNNING -- FUEL SCARCE AND THE SUPPLY OF GAS THREATENED.",
+          "summary": "Strike by Glasgow Railway Men",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1890/12/25/archives/big-strike-in-scotland-railroad-traffic-stopped-and-business.html"
+        },
+        {
+          "headline": "FOUR BLOCKS LAID WASTE; LONDON LOSES AT LEAST TWO MILLIONS BY FIRE. A LARGE NUMBER OF WAREHOUSES DESTROYED -- A BIG LOSS IN SEALSKINS ALONE -- THE USELESSNESS OF HAND ENGINES SHOWN.",
+          "summary": "Fire in Queen Victoria Street; Loss £400,000",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Large_bonfire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1890/12/31/archives/four-blocks-laid-waste-london-loses-at-least-two-millions-by-fire-a.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Boulons_anti-sdf_sur_un_perron_%28Marseille%2C_France%29.jpg/1280px-Boulons_anti-sdf_sur_un_perron_%28Marseille%2C_France%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: A FIGHT WITH THE HOSTILES; PARNELL SPLITS HIS PARTY; BIG STRIKE IN SCOTLAND.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.207
+      }
+    }
+  ]
+}
