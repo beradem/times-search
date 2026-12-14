@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T20:42:18.864487+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1914,
+        "month": 8
+      },
+      "stories": [
+        {
+          "headline": "ARMED LINER SUNK BY THE BRITISH; Cruiser High Flyer Sends Kaiser Wilhelm der Grosse to Bottom Off African Coast. WAS COMMERCE DESTROYER British Lose One Killed and Five Wouded ;- Survivors of Kaiser Landed. GERMAN CRUISER SMASHED Magdeburg, Stranded and Attacked by Russians, Blown Up ;- 17 Killed ;- Mines Sink Two Ships.",
+          "summary": "British cruiser Highflyer sinks Kaiser Wilhelm der Grosse",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Olympic_and_Titanic.jpg/1280px-Olympic_and_Titanic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1914/08/28/archives/armed-liner-sunk-by-the-british-cruiser-high-flyer-sends-kaiser.html"
+        },
+        {
+          "headline": "KAISER IGNORES JAPAN'S DEMAND; TIME LIMIT ENDS; German Government Makes No Reply to Ultimatum ;- War Is Probably Now On. ENVOY ORDERED TO LEAVE Japanese Charge Instructed Throug h Washington to Quit Berlin at 4 A.M. Today. JAPAN EMBARKS TROOPS Shanghai Hears That 16,000 Men Are on Transports Ready to Move on Kiao-Chau. BIG FLEET ALSO ON PATROL London and Washington Both Believe Japan Will Begin Attack on Germans at Once. ALL NON-COMBATANTS FLEE American Ambassadors to Take Charge of Japanese and German Interests in Hostile Lands. KAISER IGNORES JAPAN'S DEMAND",
+          "summary": "Ambassadors will protect German and Japanese interests during hostilities",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Schlacht_am_Wei%C3%9Fen_Berg_C-K_063.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1914/08/23/archives/kaiser-ignores-japans-demand-time-limit-ends-german-government.html"
+        },
+        {
+          "headline": "Kaiser at the Front With His Three Sons; Berlin Press Hails His Act With Enthusiasm",
+          "summary": "arrives at Mainz",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1914/08/18/archives/kaiser-at-the-front-with-his-three-sons-berlin-press-hails-his-act.html"
+        },
+        {
+          "headline": "ITALY WITH 800,000 MAY JOIN THE ALLIES; Swiss Papers Learn of Country-Wide Preparations for War ;- French Frontier Vacated.",
+          "summary": "England is key to Italy's attitude toward Triple Alliance",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Portland_HeadLight_%28cropped%29.jpg/1280px-Portland_HeadLight_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1914/08/30/archives/italy-with-800000-may-join-the-allies-swiss-papers-learn-of.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Olympic_and_Titanic.jpg/1280px-Olympic_and_Titanic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: ARMED LINER SUNK BY THE BRITISH; KAISER IGNORES JAPAN'S DEMAND; Kaiser at the Front With His Three Sons.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.545
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1977,
+        "month": 8
+      },
+      "stories": [
+        {
+          "headline": "ELVIS PRESLEY DIES; ROCK SINGER WAS 42; Heart Failure Is Cited by Coroner—Acclaim Followed Early Scorn’",
+          "summary": "Rock singer Elvis Presley dies at age 42; biog; illus (M)",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Elvis_Presley_-_Elvis_Presley_album_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1977/08/17/archives/elvis-presley-dies-rock-singer-was-42-heart-failure-is-cited-by.html"
+        },
+        {
+          "headline": "3 Key Arab Countries Link Signing Of Israel Treaty to Overall Accord",
+          "summary": "Comment on decision by Begin's Govt to build new settlements and extend Israeli services to West Bank and US expression of concern (M)",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1977/08/21/archives/3-key-arab-countries-link-signing-of-israel-treaty-to-overall.html"
+        },
+        {
+          "headline": "Carey and Beame Rated Adversely In a Poll of Party Members in City",
+          "summary": "3d in series of articles based on NY Times/Channel 2 survey of regis Dem voters in NYC finds that slightly more than half surveyed disapprove of Beame's performance in office, including 35% who strongly disapprove; total of 38% approve; graph (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Luchtfoto_van_Lower_Manhattan.jpg/1280px-Luchtfoto_van_Lower_Manhattan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1977/08/26/archives/carey-and-beame-rated-adversely-in-a-poll-of-party-members-in-city.html"
+        },
+        {
+          "headline": "REPORT ON LANCE FINDS NO GROUND FOR PROSECUTION, BUT IS CRITICAL; PRESIDENT BACKS HIS BUDGET CHIEF",
+          "summary": "Currency Comptroller Heimann says he finds no ground for prosecution of Lance, but scores Lance's banking practices, lr to Sen Ribicoff accompanying rept to Sen Governmental Affairs Com; says Lance's recurring pattern of shifting bank relationships and practice of borrowing money from banks where Calhoun First Natl Bank had accts 'raises unresolved questions as to what constitutes acceptable banking practice'; says 3 areas of inquiry remain open, including failure of Comptroller's office to follow internal rules or to properly perform their responsibilities; also cites allegations that Natl Bank of Ga may not have adequately controlled accts of its leased or owned aircraft, and certain 'unspecified' matters involving periods before '75; revs Lance's relationships with First Natl Bank of Chicago, Mfrs Hanover Trust Co, Calhoun Bank and other insts; practice of Calhoun Bank, in allowing officers and members of their families to overdraw their personal accts, represented unsound and unsafe banking practices and amounted to violation of Fed law; Lance maintains rept is favorable; pledges to remain in Govt; Pres Carter interrupts vacation; meets with Lance and wife; tells news conf Heimann's rept has answered questions raised against Lance; Sen Governmental Affairs Com to hold additional hearings on Lance's activities; Sen Banking Com to monitor Heimann's continuing inquiry; expected to hold hearings; Heimann reptdly to determine conditions under which Lance used plane belonging to Natl Bank of Ga since becoming OMB Dir; findings of Heimann rept detailed; Lance illus with Carter (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bert_Lance_%28businessman_and_Director_of_Office_of_Management_and_Budget_under_President_Jimmy_Carter%29.jpg/1280px-Bert_Lance_%28businessman_and_Director_of_Office_of_Management_and_Budget_under_President_Jimmy_Carter%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1977/08/19/archives/report-on-lance-finds-no-ground-for-prosecution-but-is-critical.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Elvis_Presley_-_Elvis_Presley_album_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: ELVIS PRESLEY DIES; 3 Key Arab Countries Link Signing Of Israel Treaty to Overall Accord; Carey and Beame Rated Adversely In a Poll of Party Members in City.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.598
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1959,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "REBELS DISSOLVE CUBAN CONGRESS; OFFICIALS OUSTED; Urrutia Drops Governors and Mayors -- Castro Due in Havana Tomorrow KEY POSTS ARE FILLED Regime Will Rule by Decree for at Least 18 Months -- Free Election Planned REBELS DISSOLVE CUBAN CONGRESS",
+          "summary": "Provisional Pres Urrutia says gambling will be abolished, s, Havana U",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg/1280px-Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1959/01/07/archives/rebels-dissolve-cuban-congress-officials-ousted-urrutia-drops.html"
+        },
+        {
+          "headline": "PRESIDENT SEES 'SCHIZOPHRENIA' IN BUDGET CRITICS; Says They Are 'on All Sides' of the Question -- Supports Estimate of Revenue INFLATION FIGHT URGED Eisenhower Tells Newsmen He Still 'Despises' Controls on Wages and Prices President Derides Fiscal Critics For 'Budgetary Schizophrenia'",
+          "summary": "Eisenhower again warns on inflation, news conf; sees it harmful to growth",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/A._G._Rosengarten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1959/01/22/archives/president-sees-schizophrenia-in-budget-critics-says-they-are-on-all.html"
+        },
+        {
+          "headline": "KHRUSHCHEV SAYS 'THAW' IS POSSIBLE IN THE 'COLD WAR'; Premier Cites Mikoyan Talks in Plea for Relaxation of East-West Tension AVOWS A FEAR OF WAR 'Clock Ticks On' as Plants Turn Out Arms, He Says at Indian Reception Khrushchev Sees 'Thaw' Possible In Relations of East and West",
+          "summary": "Khrushchev deplores W Ger Amb Kroll rejection of bid, s, Moscow reception",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/1280px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1959/01/27/archives/khrushchev-says-thaw-is-possible-in-the-cold-war-premier-cites.html"
+        },
+        {
+          "headline": "BONN AIDES WEIGH SOVIET UNITY PLAN; Study Confederation Idea in Mapping Policy for West's German Talks Bonn Aides Study Soviet Plans For Reunification of Germany",
+          "summary": "W Ger studies USSR confed proposals to see if some elements might spur reunification; reluctance to shift discussed; Adenauer plans informal talks with Brit leaders",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1959/01/27/archives/bonn-aides-weigh-soviet-unity-plan-study-confederation-idea-in.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg/1280px-Fidel_Castro_and_his_men_in_the_Sierra_Maestra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: REBELS DISSOLVE CUBAN CONGRESS; PRESIDENT SEES 'SCHIZOPHRENIA' IN BUDGET CRITICS; KHRUSHCHEV SAYS 'THAW' IS POSSIBLE IN THE 'COLD WAR'.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.555
+      }
+    }
+  ]
+}
