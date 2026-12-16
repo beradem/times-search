@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-16T00:14:32.531930+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1945,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "END COMES SUDDENLY AT WARM SPRINGS; Even His Family Unaware of Condition as Cerebral Stroke Brings Death to Nation's Leader at 63 ALL CABINET MEMBERS TO KEEP POSTS Funeral to Be at White House Tomorrow, With Burial at Hyde Park Home-- Impact of News Tremendous Funeral Tomorrow Afternoon ROOSEVELT IS DEAD; TRUMAN PRESIDENT News of Death Stuns Capital Personal Physician Surprised Flag at Capitol Lowered More Than Mere Words",
+          "summary": "Roosevelt, Franklin D",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lucy_Mercer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/04/13/archives/end-comes-suddenly-at-warm-springs-even-his-family-unaware-of.html"
+        },
+        {
+          "headline": "TRUMAN FOR LAWS ROOSEVELT ASKED; He Tells Leaders He Favors Trade, Fund and Other Plans, Opposes Draft Changes Hannegan Among Callers TRUMAN FOR LAWS ROOSEVELT ASKED Foreign Ministers Received First Veto by the President Senate Aid Pledged Truman",
+          "summary": "Calls on Pres Truman",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/TRUMAN_58-766-06_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/04/20/archives/truman-for-laws-roosevelt-asked-he-tells-leaders-he-favors-trade.html"
+        },
+        {
+          "headline": "CARRIER ROOSEVELT IS CHRISTENED HERE; Widow Speaks at Floating of $90,000,000 Ship--Forrestal Reveals Navy's Strength For Strong Naval Force U.S.S. ROOSEVELT CHRISTENED HERE To Carry Eighty Fast Planes Veteran Marines in Guard Forrestal Lauds Roosevelt Navy's Growth Revealed Prospective Skipper Present",
+          "summary": "Christens aircraft carrier Franklin Delano Roosevelt",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/1280px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/04/30/archives/carrier-roosevelt-is-christened-here-widow-speaks-at-floating-of.html"
+        },
+        {
+          "headline": "REPUBLICANS ASK PREVIEW OF HELP WE PLAN FOR WORLD; Vandenberg Says This Country Cannot Undertake to Be 'Permanent Almoner' CALLS FOR NINE LISTINGS Taft Submits Amendment to Assure End of Lend-Lease When War Needs End Taft Backs Vandenberg Points to Our Own Burdens REPUBLICANS ASK WORLD AID DATA",
+          "summary": "Sen opens debate on Lend-Lease Act extension bill; Taft offers amendment to Vorys amendment against post-war non-mil use",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg/1280px-Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/04/10/archives/republicans-ask-preview-of-help-we-plan-for-world-vandenberg-says.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lucy_Mercer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: END COMES SUDDENLY AT WARM SPRINGS; TRUMAN FOR LAWS ROOSEVELT ASKED; CARRIER ROOSEVELT IS CHRISTENED HERE.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.688
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1973,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "VIETNAM PEACE PACTS SIGNED; AMERICA'S LONGEST WAR HALTS",
+          "summary": "Comment on depressed state of stock and bond mkts stemming from fears about effect of new Phase 3 econ program and related problems; notes mkt failed to react to signing of peace pact in Vietnam",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1973/01/28/archives/vietnam-peace-pacts-signed-americas-longest-war-halts-built-on.html"
+        },
+        {
+          "headline": "KISSINGER ENDS ‘USEFUL’ SESSIONS WITH THO AND RETURNS TO REPORT; SAYS NIXON WILL DECIDE NEXT STEP",
+          "summary": "Comment on developments in Kissinger-Le Duc Tho private peace talks in Paris; comment on issues Nixon deems crucial for a 'peace of justice and conciliation and on problems of truce acceptance by S Vietnamese Pres Nguyen Van Thieu; Kissinger illus",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1973/01/14/archives/kissinger-ends-useful-sessions-with-the-and-returns-to-report-says.html"
+        },
+        {
+          "headline": "NIXON' ECONOMIC REPORT PREDICTS SLOWER GROWTH AND SAYS IT IS DESIRABLE",
+          "summary": "Econ Rept",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1973/01/31/archives/nixons-economic-report-predicts-slower-growth-and-says-it-is.html"
+        },
+        {
+          "headline": "MANDATORY WAGE‐PRICE CONTROLS ENDED EXCEPT IN FOOD, HEALTH, BUILDING FIELDS; NIXON CALLS FOR VOLUNTARY COMPLIANCE",
+          "summary": "Pres Nixon on ends wage and price controls, except for those involving health care, food and construction, replacing them with system relying mainly on 'voluntary cooperation'; surveillance will be focused on wage trends for health care",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Richard_Nixon_presidential_portrait_%282%29.jpg/1280px-Richard_Nixon_presidential_portrait_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1973/01/12/archives/mandatory-wageprice-controls-ended-except-in-food-health-building.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: VIETNAM PEACE PACTS SIGNED; KISSINGER ENDS ‘USEFUL’ SESSIONS WITH THO AND RETURNS TO REPORT; NIXON' ECONOMIC REPORT PREDICTS SLOWER GROWTH AND SAYS IT IS DESIRABLE.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.705
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1969,
+        "month": 7
+      },
+      "stories": [
+        {
+          "headline": "ASTRONAUTS SPEEDING TOWARD THE MOON; FIRST DAY OF APOLLO FLIGHT IS FLAWLESS; NIXON ASKS FOR NATIONAL HOLIDAY MONDAY; CRAFT ON TARGET World Watches Start of Man's Attempt to Achieve Landing Astronauts Speeding Toward the Moon; First Day of Apollo 11 Flight Is Flawless World Watches the Start Of Attempt for a Landing",
+          "summary": "CAPE KENNEDY, Fla., Thursday, -- Three American astronauts commissioned to fulfill an age-old dream and a national goal of the decade were streaking across the black sea of space today in man's first attempt to walk on another world -- the moon.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/1280px-Neil_Armstrong_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1969/07/17/archives/astronauts-speeding-toward-the-moon-first-day-of-apollo-flight-is.html"
+        },
+        {
+          "headline": "NIXON PLANS CUT IN MILITARY ROLE FOR U.S. IN ASIA; Starting Tour, He Promises Respect for Commitments, but Under New Forms ARRIVES IN PHILIPPINES President, at Guam, Asserts Nation Won't Be Drawn Into More Vietnams President Nixon Declares That U.S. Will Reduce Its Military Commitments in Asia POLICIES OUTLINED AT START OF TOUR He Says Nation Will Not Be Drawn Into Future Wars Like That in Vietnam",
+          "summary": "Nixon says he may order reduction in mil operations in S Vietnam if it would help negotiations to end war, news conf, Guam; favors summit meeting with USSR in search for end of war, but doubts USSR would work for settlement in pub forum; concedes many Amers are frustrated with war and want reduction in US commitment",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1969/07/26/archives/nixon-plans-cut-in-military-role-for-us-in-asia-starting-tour-he.html"
+        },
+        {
+          "headline": "HOUSE UNIT ACTS TO INCREASE TAX ON CAPITAL GAINS; Mills Also Indicates Action by Committee to Reduce Oil-Depletion Allowance SENATE DEBATE GOES ON Long and Dirksen Continue to Press for Early Move on Surcharge Extension House Unit Acting on Capital Gains",
+          "summary": "Maneuvering continues in Sen on linking tax reform and income tax surcharge extension; Sen E M Kennedy hacks view of Dem leadership that entire matter should be treated jointly in Sept; offers 8 major reforms",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pieter_Brueghel_the_Younger%2C_%27Paying_the_Tax_%28The_Tax_Collector%29%27_oil_on_panel%2C_1620-1640._USC_Fisher_Museum_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1969/07/16/archives/house-unit-acts-to-increase-tax-on-capital-gains-mills-also.html"
+        },
+        {
+          "headline": "BURGER TO PRESS JUDICIAL REFORM; Pledges to Make Off-Bench Effort in Drive to Improve Administration of Justice BURGER TO PRESS JUDICIAL REFORM",
+          "summary": "Chief Justice Burger disputes Time magazine statement that he is concerned that recent Sup Ct decisions have hampered criminal prosecutors, int; says he backs stronger defense side",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1969/07/02/archives/burger-to-press-judicial-reform-pledges-to-make-offbench-effort-in.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/1280px-Neil_Armstrong_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: ASTRONAUTS SPEEDING TOWARD THE MOON; NIXON PLANS CUT IN MILITARY ROLE FOR U.S. IN ASIA; HOUSE UNIT ACTS TO INCREASE TAX ON CAPITAL GAINS.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.581
+      }
+    }
+  ]
+}
