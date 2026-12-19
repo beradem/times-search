@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:59:01.163268+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1937,
+        "month": 7
+      },
+      "stories": [
+        {
+          "headline": "WARSHIP'S PLANES START SEARCH FOR MISS EARHART; NO DEFINITE SIGNAL HEARD; COLORADO IN ACTION Director of Hunt Says Fliers' Fate Should Be Known Monday 104,000 SQ. MILES COVERED Itasca, Swan Have Scanned Area North of Howland--Lexington Speeds West PUTNAM STILL HOPEFUL Husband of Lost Flier Believes She May Be Found in Area Below Howland Islands Mysterious Signals Continue Expects to Know by Monday Lexington's Speed a Factor WARSHIP'S PLANES JOIN EARHART HUNT Putnam Keeps Up Hope Son to Join Putnam FROWN ON 'STUNT FLYING' WHERE EARHART PLANE IS BEING SOUGHT",
+          "summary": "por",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Charles_Lindbergh_%28Harris_%26_Ewing_photo%2C_cropped%29.jpg/1280px-Charles_Lindbergh_%28Harris_%26_Ewing_photo%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1937/07/08/archives/warships-planes-start-search-for-miss-earhart-no-definite-signal.html"
+        },
+        {
+          "headline": "ALLIANCE WINS DAY; Former Foes of Leader Desert Whalen to Join in Fight on New Deal SOME CHIEFS DEFIANT Hines and Kenneally Break With Organization to Side With 4 County Heads PRIMARY FIGHTS SURE County and District Contests Foreseen-Court Bill Defeat a Factor in Outcome Victory for Dooling Copeland Is Silent COPELAND VICTOR IN TAMMANY FIGHT Kennedy Acts for Dooling Court Plan Collapse a Factor Hines Explains Vote Some Delay at Start Call for Primary Read Alliance Is Confirmed Untermyer Backs Whalen",
+          "summary": "Tammany exec com names Levy",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1937/07/23/archives/alliance-wins-day-former-foes-of-leader-desert-whalen-to-join-in.html"
+        },
+        {
+          "headline": "JAPANESE TAKE TWO TOWNS IN FIGHTING NEAR PEIPING; CHINESE PREPARE FOR WAR; PEACE MOVES FAIL Japan Is Suspected of Plan to Increase Hold on North China NANKING TROOPS ON MOVE Chiang Kai-shek Is Reported to Have Ordered His Air Force to Be Mobilized JAPAN SEES A BIG CHANCE Army Believes Soviet Forces in East Are Too Upset to Intervene Effectively The Chinese Situation Renewal of the Fighting Japanese Rush Troops JAPANESE CAPTURE 2 TOWNS IN CLASH Chinese Expected Attack More Japanese On Way U. S. Embassy Car Halted FIGHTING AT PEIPING",
+          "summary": "Truce violated; fighting renewed; Japanese capture Lungwangmiao and Tunghsinchuang; martial law tightened in Peiping; J Belden, Amer, reptd wounded; both sides reinforce troops, map of area",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/33rd_APEC_Economic_Leaders%27_Meeting_%28APEC_China_2026%29_group_photo.jpg/1280px-33rd_APEC_Economic_Leaders%27_Meeting_%28APEC_China_2026%29_group_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1937/07/11/archives/japanese-take-two-towns-in-fighting-near-peiping-chinese-prepare.html"
+        },
+        {
+          "headline": "LEWIS-ROOSEVEL T BREAK IS HINTED; C.I.O. SEES LET-DOWN; UNION TOO 'SPEEDY' It Also Is Taking In Too Much Territory, Some at Capital Feel CABINET REMARKS CITED Roper and Perkins Views Are Taken by Labor to Mean 'Scuttling' of Drive ROBINSON TEST EXPECTED C. I. O., Opposing Him for Bench, May Open Attack by Effort to Link Him to Utilities Day's Labor Developments Roosevelt-Lewis Break Seen Miss Perkins's Actions Cited Washington saw a possibility of a break between the administration and John L. Lewis over the C. I. O.'s militant policies. Page 1. Secretary Roper, in an appeal for industrial peace, said the public will not tolerate extremists on either side. Page 6. Troops were on hand at Cleveland to keep peace as Republic Steel prepared to reopen four struck plants. Page 1. Johnstown officials believed that the C. I. O. had suffered a setback in failure of the crowd at the strike mass meeting there to live up to expectations. Page 5.",
+          "summary": "CIO circles discuss possible Lewis-Roosevelt break",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/1280px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1937/07/06/archives/lewisroosevel-t-break-is-hinted-cio-sees-letdown-union-too-speedy-i.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Charles_Lindbergh_%28Harris_%26_Ewing_photo%2C_cropped%29.jpg/1280px-Charles_Lindbergh_%28Harris_%26_Ewing_photo%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: WARSHIP'S PLANES START SEARCH FOR MISS EARHART; ALLIANCE WINS DAY; JAPANESE TAKE TWO TOWNS IN FIGHTING NEAR PEIPING.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.666
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1931,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "EMPIRE STATE TOWER, TALLEST IN WORLD, IS OPENED BY HOOVER; THE HIGHEST STRUCTURE RAISED BY THE HAND OF MAN",
+          "summary": "Pres Hoover presses button for opening; sends message to A E Smith; thousands see ceremony; illus",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1931/05/02/archives/empire-state-tower-tallest-in-world-is-opened-by-hoover-the-highest.html"
+        },
+        {
+          "headline": "BRIAND UPHELD, 430 TO 52, TO FIGHT CUSTOMS UNION; CAN BE FRENCH PRESIDENT; DEFENDS HIS PEACE POLICY Foreign Minister Says War Is Further Off Due to His Long Struggle. TWO BLIND DEPUTIES CLASH Scapini Joins in Attack, While Thebault Takes Up Fight for the Defense. BRIAND CANDIDACY LIKELY But Radical-Socialists Delay Action Until They Confer With Other Groups. Will Go to Geneva. Caught in Briand's Net. BRIAND IS UPHELD; CAN BE PRESIDENT Communist Joins Attack. Claims Support of Leaders. Sketches Origins of Situation. Herriot Supports Briand. MOVE FOR BRIAND CANDIDACY. But Radical-Socialists Delay to Consult Other Groups.",
+          "summary": "Supports foreign policy of A Briand",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%22Dispatches%22%2C_by_Michael_Herr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1931/05/09/archives/briand-upheld-430-to-52-to-fight-customs-union-can-be-french.html"
+        },
+        {
+          "headline": "HOOVER URGES NATION TO BE STEADFAST IN THIS 'VALLEY FORGE' OF DEPRESSION; WAR DEAD HONORED HERE AND ABROAD; 20,000 HEAR THE PRESIDENT Resist the Lure of 'The Rosy Path to Every Panacea,' He Counsels. SPEAKS UNDER BLAZING SUN Sweltering Heat Overcomes Several in Audience, Gathered on Historic Camp Site. OVATION FOLLOWS SPEECH Greets Union and Confederate Veterans and Visits Washington's Headquarters. Compares Two Crises. A Triumph of Character.\" HOOVER ASKS NATION TO BE STEADFAST Interrupted by Applause. Shakes Hands of Veterans. Visit Washington's Headquarters.",
+          "summary": "S at Memorial Day celebration at Gettysburg",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/President_Hoover_portrait.jpg/1280px-President_Hoover_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1931/05/31/archives/hoover-urges-nation-to-be-steadfast-in-this-valley-forge-of.html"
+        },
+        {
+          "headline": "AIR FLEET WILL FLY DOWN HUDSON TODAY IF WEATHER PERMITS; The City Is Scheduled to Get Another View of Armada as It Returns From Boston. A RECORD ACHIEVED THERE 600 Planes of Division, After \"Battle\" Aloft, Pass in Review in 11 Minutes. SWEEP OVER NEW ENGLAND Army Craft Pierce Fog of Maine Coast and Cross Vermont and New Hampshire Mountains. Battle Way Over Mountains. Cut Clouds to Rendezvous. AIR FLEET WILL FLY DOWN HUDSON TODAY Sky Battle Enthralls Crowds. Pursuits \"Annihilate\" Bombers. Price Wins Close \"Dog Fight.\" Division in Fastest Review. Bingham Regrets Sunday Work. Storm Scatters Mountain Fliers. Reunion of Mathewsons. Goodrich Lands at Quarry Edge. SEEKS SAFETY OF FLIERS. Atlantic City Official Orders Beaches Cleared and Boats Ready. THRONGS SNARL TRAFFIC. Women Faint and Children Are Endangered in Boston Jam.",
+          "summary": "Death",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/NHIndustries_NH90_at_Paris_Air_Show_2025_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1931/05/26/archives/air-fleet-will-fly-down-hudson-today-if-weather-permits-the-city-is.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: EMPIRE STATE TOWER, TALLEST IN WORLD, IS OPENED BY HOOVER; BRIAND UPHELD, 430 TO 52, TO FIGHT CUSTOMS UNION; HOOVER URGES NATION TO BE STEADFAST IN THIS 'VALLEY FORGE' OF DEPRESSION.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.587
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1957,
+        "month": 10
+      },
+      "stories": [
+        {
+          "headline": "PRESIDENT ORDERS MISSILE SPEED-UP; AVOIDS FUND RISE; Expresses Concern Over Lag in Development--Cutback Likely in Armed Forces CHIEF ADVISERS MEET Security Council Discusses Soviet Satellite--Increase in Defense Budget Denied Discusses Satellite PRESIDENT SEEKS MISSILE SPEED-UP Warning From Bureau",
+          "summary": "Eisenhower orders speed-up within present fiscal limits; added funds reptdly available through further cuts in conventional forces; Sen Knowland repts Pres discussed matter with him at White House breakfast",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/ILA_2008_PD_446.JPG/1280px-ILA_2008_PD_446.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1957/10/13/archives/president-orders-missile-speedup-avoids-fund-rise-expresses-concern.html"
+        },
+        {
+          "headline": "COMMUTERS HERE IN FINANCIAL TRAP WITH 9 RAILROADS; Lines Demand Government Aid to End Ruinous Deficit of Rush-Hour Service Would Paralyze Traffic All Residents Affected Metropolitan Commuters and Railroads Are Trapped in Ruinous Fiscal Squeeze 9 ROADS INVITING GOVERNMENT AID Rush-Hour Service Called a Losing Prospect--Present Rules and Taxes Hit Government Aid Sought Help to Others Cited 'On Borrowed Time' Highways a Blow L.I.R.R. Gets Concessions Deficit Formula Disputed Executives Give Views 'A Public Service' Curtailment Sought 'Last Chance' Awaited Other, Hudson Plans Moses Nominates Authority And More Criticism Constitutional Snag Seen Tax Abatement Backed Israel Meeting Scheduled",
+          "summary": "C Knowles on NYC area commuter rr problems",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1957/10/07/archives/commuters-here-in-financial-trap-with-9-railroads-lines-demand.html"
+        },
+        {
+          "headline": "PRESIDENT CALLS M'ELROY FOR TALK ON MISSILES LAG; Meeting Planned Today as Congressional Demands for Inquiry Increase 2-PARTY REVIEW URGED Knowland Objects to Soviet Space Bid--3 Legislators Propose Satellite Drive Speed-up is Reported Both Parties Blamed PRESIDENT CALLS M'ELROY FOR TALK",
+          "summary": "Sen Knowland on feat, implications for US, TV int; other Cong reaction; Repr Keating urges, Adm Wright opposes 'crash' program",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1957/10/14/archives/president-calls-melroy-for-talk-on-missiles-lag-meeting-planned.html"
+        },
+        {
+          "headline": "SUEZ FEE WEIGHED TO REPAY LENDERS; U.N. Head to Urge Voluntary Surcharge to Meet Cost of Reopening Canal SUEZ FEE WEIGHED TO REPAY LENDERS Talks on Surcahrge Held",
+          "summary": "to propose voluntary surcharge",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Golgotha_%28Church_of_the_Holy_Sepulchre%29.jpg/1280px-Golgotha_%28Church_of_the_Holy_Sepulchre%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1957/10/16/archives/suez-fee-weighed-to-repay-lenders-un-head-to-urge-voluntary.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/ILA_2008_PD_446.JPG/1280px-ILA_2008_PD_446.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: PRESIDENT ORDERS MISSILE SPEED-UP; COMMUTERS HERE IN FINANCIAL TRAP WITH 9 RAILROADS; PRESIDENT CALLS M'ELROY FOR TALK ON MISSILES LAG.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.511
+      }
+    }
+  ]
+}
