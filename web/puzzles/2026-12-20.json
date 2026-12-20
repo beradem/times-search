@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:02:30.701433+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1876,
+        "month": 6
+      },
+      "stories": [
+        {
+          "headline": "A SPIRITED FIGHT WITH INDIANS.; GEN. CROOK'S COMMAND ENGAGED WITH SIOUX WARRIORS SEVERAL KILLED AND A NUMBER WOUNDED ON BOTH SIDES MARKED GALLANTRY OF THE TROOPS.",
+          "summary": "CHEYENNE,. As intimated in the last dispatch, Gen. Crook's command left camp on the morning of the 16th inst. with four day's ratious and struck across to the Rosebud, a branch of the Yellowstone, in Montana. Following down this creek next morning about five miles, the Snake and Crow scouts brought word from the front that the Sioux were in force at the Hills, and by 8:30 o'clock...",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/U.S._Army-Cavalry_Pursuing_Indians-1876_%28cropped%29.jpg/1280px-U.S._Army-Cavalry_Pursuing_Indians-1876_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1876/06/24/archives/a-spirited-fight-with-indians-gen-crooks-command-engaged-with-sioux.html"
+        },
+        {
+          "headline": "MR. BLAINE'S DESPERATION.; CONFRONTED BY HIS OWN WRITING. A MEMORABLE INTERVIEW WITH THE WITNESS MULLIGAN LETTERS SECURES BY SUBTERFUGE WHICH THE COMMITTEE ORDER BLAINE TO SURRENDER HISPRIVATE MEMORANDUM BOOK OF THE DISTRIBUTION OF FORT SMITH STOCK.",
+          "summary": "Mulligan's Correspondence Secured by a Subterfuge",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/DrillRig.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1876/06/02/archives/mr-blaines-desperation-confronted-by-his-own-writing-a-memorable.html"
+        },
+        {
+          "headline": "A FINE DAY'S RACING.; SOME FAST HORSES AT JEROME PARK. THE THREE-QUARTER DASH WON BY MADGE BRILLIANT VICTORY OF LIZZIE R. BELMONT'S FIDDLESTICK CAPTURES THE WITHERS STAKE ORE KNOB WINS THE MILE-AND-A-HALF DASH THE MILE-AND A-QUARTER RACE WON BY SPINDRIFT.",
+          "summary": "The opening day of the Jerome Park Spring Meeting was such a success as fine weather, large attendance, good running, and a reasonable number of victories for the favorites could make it. Five races were down on tho programme, in each a sufficient number of horses started to give variety and picturesqueness to the contests, and every race was well contested.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Camptown_Races_Original_Cover.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1876/06/04/archives/a-fine-days-racing-some-fast-horses-at-jerome-park-the-threequarter.html"
+        },
+        {
+          "headline": "DELEGATES TO CINCINNATI.; THE WASHINGTON DEVELOPMENTS. ALABAMA 20 VOTES. CONTESTING DELEGATION. ARKANSAS 12 VOTES. CALIFORNIA 12 VOTES. CONNECTICUT 12 VOTES. DELAWARE 6 VOTES. GEORGIA 22 VOTES. ILLINOIS 42 VOTES. INDIANA 30 VOTES. IOWA 22 VOTES. KANSAS 10 VOTES. KENTUCKY 24 VOTES. LOUISIANA 16 VOTES. MAINE 14 VOTES. MARYLAND 16 VOTES. MASSACHUSETTS 26 VOTES. MICHIGAN 22 VOTES. MINNESOTA 10 VOTES. MISSISSIPPI 16 VOTES. MISSOURI 30 VOTES. NEBRASKA 6 VOTES. NVADA 6 VOTES. NEW-HAMPSHIRE 10 VOTES. NEW-JERSEY 18 VOTES. NEW-YORK 70 VOTES. NORTH CAROLINS 20 VOTES. OHIO 44 VOTES. OREGON 6 VOTES. PENNSYLVANIA 58 VOTES. RHODE ISLAND 8 VOTES. SOUTH CAROLINA 14 VOTES. TENNESSEE 24 VOTES. TEXAS 16 VOTES. VERMONT 10 VOTES. VIRGINIA 22 VOTES. WEST VIRGINIA 10 VOTES. WISCONSIN 20 VOTES. ARIZONA 2 VOTES. COLORADO 2 VOTES. DAKOTA 2 VOTES. DISTRICT OF COLUMBIA 2 VOTES. IDAHO 2 VOTES. MONTANA 2 VOTES. NEW-MEXICO 2 VOTES. UTAH 2 VOTES. WASHINGTON 2 VOTES. WYOMING 2 VOTES. SUMMARY BY STATES.",
+          "summary": "Delegates; Complete List",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/2016_RNC_floor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1876/06/03/archives/delegates-to-cincinnati-the-washington-developments-alabama-20.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/U.S._Army-Cavalry_Pursuing_Indians-1876_%28cropped%29.jpg/1280px-U.S._Army-Cavalry_Pursuing_Indians-1876_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: A SPIRITED FIGHT WITH INDIANS.; MR. BLAINE'S DESPERATION.; A FINE DAY'S RACING..",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.183
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1912,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "THRILLING STORY BY TITANIC'S SURVIVING WIRELESS MAN; Bride Tells How He and Phillips Worked and How He Finished a Stoker Who Tried to Steal Phillips's Life Belt -- Ship Sank to Tune of \"Autumn\"",
+          "summary": "Carpathia in NYC with 745 survivors including 206 crewmen and 4 officers; 1,595 perished; survivors say ship sank while band stood on deck playing song 'Autumn'; Titanic's surviving wireless operator H Bride tells how he and Phillips sent messages for help; eyewitnesses give accts of sinking, acts of heroism and reactions to disaster; say many women refused to be rescued without husbands; fireman H Senior tells how Smith refused to be saved; Carpathia wireless operator H T Cottam acct of how he recd and responded to Titanic's 'CQD,'",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jack_George_Phillips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1912/04/19/archives/thrilling-story-by-titanics-surviving-wireless-man-bride-tells-how.html"
+        },
+        {
+          "headline": "WEST VIRGINIA ALSO WON BY ROOSEVELT; Colonel Carries 24 Counties, Which Gives Him a Majority of State Convention Delegates.",
+          "summary": "Results of primaries in 24 counties",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1912/04/21/archives/west-virginia-also-won-by-roosevelt-colonel-carries-24-counties.html"
+        },
+        {
+          "headline": "SAIONJI'S REPLY ENDS MAGDALENA BUGABOO; Japanese Premier's Message to The Time, Washington Agrees, Closes the \"Incident.\"",
+          "summary": "Washington considers incident closed; Taft readying reply to Lodge resolution",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/1280px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1912/04/07/archives/saionjis-reply-ends-magdalena-bugaboo-japanese-premiers-message-to.html"
+        },
+        {
+          "headline": "$100,000,000 PRICE ON RAILWAY MERGER; New Haven Must Spend This on Improvements, Says Foss, to Take Over Boston & Maine.",
+          "summary": "Gov E N Foss message to pub urges letting NY,NH&H lease Boston & Maine on condition it spend $100 million for improvements in and near Boston",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Alaska_Railroad_oil_train_at_Nenna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1912/04/11/archives/100000000-price-on-railway-merger-new-haven-must-spend-this-on.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jack_George_Phillips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: THRILLING STORY BY TITANIC'S SURVIVING WIRELESS MAN; WEST VIRGINIA ALSO WON BY ROOSEVELT; SAIONJI'S REPLY ENDS MAGDALENA BUGABOO.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.4
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1960,
+        "month": 11
+      },
+      "stories": [
+        {
+          "headline": "KENNEDY APPEARS TO LEAD IN STATE; RELIGION A FACTOR; Estimates of Margin Range Up to a Million -- Catholic Issue May Be Decisive KENNEDY APPEARS TO LEAD IN STATE",
+          "summary": "wk, Eisenhower role, campaign as whole revd; illus",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Robert_F._Kennedy.jpg/1280px-Robert_F._Kennedy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1960/11/06/archives/kennedy-appears-to-lead-in-state-religion-a-factor-estimates-of.html"
+        },
+        {
+          "headline": "KENNEDY ASSURES 3 WESTERN ALLIES ON COMMON GOALS; He Answers Congratulatory Messages From de Gaulle, Macmillan and Adenauer PLEDGES COOPERATION President-Elect Starts His Vacation in Palm Beach -- Stops in Washington Kennedy Assures Allies of West Of Cooperation on Common Aims",
+          "summary": "Kennedy pledges to work for disarmament, reply to Adenauer congratulatory message",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1960/11/12/archives/kennedy-assures-3-western-allies-on-common-goals-he-answers.html"
+        },
+        {
+          "headline": "U.S. REPORT MAPS HIGH GOALS IN 60'S; TAX RISES HINTED; President's Board Calls for Sacrifices -- Asks Doubling of Help for Education CUT IN JOBLESS SOUGHT End of Racial Barriers in Colleges Is Seen -- More Foreign Aid Supported U.S. STUDY MAPS HIGH GOALS IN 60'S",
+          "summary": "Natl Goals Comm urges keeping unemployment below 4%; notes need to find 1.5 million jobs for marginal farm operators",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/A._G._Rosengarten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1960/11/28/archives/us-report-maps-high-goals-in-60s-tax-rises-hinted-presidents-board.html"
+        },
+        {
+          "headline": "NEW YORK LOSES TWO HOUSE SEATS; JERSEY GAINS ONE; California Given Eight New Members on the Basis of Rise in Population NEW YORK LOSES TWO HOUSE SEATS",
+          "summary": "Commerce Dept repts final totals; population as of was 179,323,175, not counting Amers abroad; rise is 28 million over '50; Fla 78.7% rise is greatest percentage gain; Calif, with 48.5% rise, made biggest gain in actual population; increase in West is far greater than rest of US; increase by region noted; table shows '50 and '60 populations of each state; only 3 states and DC lose population",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1960/11/16/archives/new-york-loses-two-house-seats-jersey-gains-one-california-given.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Robert_F._Kennedy.jpg/1280px-Robert_F._Kennedy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: KENNEDY APPEARS TO LEAD IN STATE; KENNEDY ASSURES 3 WESTERN ALLIES ON COMMON GOALS; U.S. REPORT MAPS HIGH GOALS IN 60'S.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.553
+      }
+    }
+  ]
+}
