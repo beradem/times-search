@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:23:08.129972+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1903,
+        "month": 12
+      },
+      "stories": [
+        {
+          "headline": "LABOR'S NEW DOCTRINE; Carroil D. Wright Says Wages System Will Pass Away. Demand of Workingmen Is to Acquire Interest as Investors -- England and Germany's Advances.",
+          "summary": "On the wage question; Philadelphia Ethical Soc; Cooper Union",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Portrait_of_Milton_Friedman.jpg/1280px-Portrait_of_Milton_Friedman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/14/archives/labors-new-doctrine-carroil-d-wright-says-wages-system-will-pass.html"
+        },
+        {
+          "headline": "SWAM IN RAGING SEA TO SAVE TORPEDO BOAT; Brooklyn Jackie Took a Line to the Submarine Craft Adder. COMPANION BOAT IS ASHORE The Moccasin Appears to be Only Slightly Damaged -- Machinery of the Adder Badly Affected.",
+          "summary": "Deering praised by Lt. England; saved the Adder",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/USS_Constitution_1997.jpg/1280px-USS_Constitution_1997.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/05/archives/swam-in-raging-sea-to-save-torpedo-boat-brooklyn-jackie-took-a-line.html"
+        },
+        {
+          "headline": "CHICAGO STRIKERS BOYCOTT FUNERALS; Prevent Carriages from Taking Part in Processions. Body of Judge Taken to the Grave in an Undertaker's Wagon -- Police Promise Protection.",
+          "summary": "Funerals Boycotted",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/20/archives/chicago-strikers-boycott-funerals-prevent-carriages-from-taking.html"
+        },
+        {
+          "headline": "COLOMBIA WAS WARNED; Correspondence Between Messrs, Hay and Beaupre Made Public. After Recognition of Panama, Colombian Council Voted 10 to 1 to Hand Minister Beaupre His Passports.",
+          "summary": "3d set of papers sent in, Hay-Beaupre letters",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bogota%2C_Colombia_%2836668708290%29.jpg/1280px-Bogota%2C_Colombia_%2836668708290%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1903/12/20/archives/colombia-was-warned-correspondence-between-messrs-hay-and-beaupre.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Portrait_of_Milton_Friedman.jpg/1280px-Portrait_of_Milton_Friedman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: LABOR'S NEW DOCTRINE; SWAM IN RAGING SEA TO SAVE TORPEDO BOAT; CHICAGO STRIKERS BOYCOTT FUNERALS.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.333
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1898,
+        "month": 2
+      },
+      "stories": [
+        {
+          "headline": "CAPT. SIGSBEE'S NARRATIVE; The Maine's Commander Knew His Ship Was Gone as Soon as He Heard the Explosion. GOOD DISCIPLINE PREVAILED Survivors Gathered on the Poop and the Captain Directed the Work of Rescue -- The Ship Was Ready for Attack.",
+          "summary": "HAVANA,. -- Capt. C. D. Sigsbee of the battleship Maine, in an interview to-day described the explosion in detail. He said:...",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/USS_Constitution_fires_a_17-gun_salute.jpg/1280px-USS_Constitution_fires_a_17-gun_salute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1898/02/20/archives/capt-sigsbees-narrative-the-maines-commander-knew-his-ship-was-gone.html"
+        },
+        {
+          "headline": "THE MAINE BLOWN UP; Terrible Explosion on Board the United States Battleship in Havana Harbor. MANY PERSONS KILLED AND WOUNDED. All the Boats of the Spanish Cruiser Alfonso XII. Assisting in the Work of Relief. None of the Wounded Men Able to Give Any Explanation of the Cause of the Disaster.",
+          "summary": "Explosion",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/USS_Constitution_1997.jpg/1280px-USS_Constitution_1997.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1898/02/16/archives/the-maine-blown-up-terrible-explosion-on-board-the-united-states.html"
+        },
+        {
+          "headline": "MINISTER DE LOME IS OUT; His Resignation Promptly Accepted by the Spanish Cabinet, but the Press Is Embittered. METHODS OF CUBANS RESENTED The Incident Expected in Diplomatic Circles to Have an Important Bearing on Cuban Affairs -- Gen. Woodford Guarded.",
+          "summary": "President McKinley's Cuban Policy Criticised in Letter to Don J. Canalejas",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1898/02/11/archives/minister-de-lome-is-out-his-resignation-promptly-accepted-by-the.html"
+        },
+        {
+          "headline": "CUBAN AUTONOMIST REGIME; Jose Maria Galvez, President of the Cabinet, Discusses Its Programme. REPORT OF A CRISIS DENIED Peace Will Come, He Declares, by the Combined Action of Arms and Politics -- No Negotiations with the Insurgents.",
+          "summary": "Cabinet; Programme Outlined by President Galvez",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/El_capitolio_no_power_%28balanced_brightness%29.png/1280px-El_capitolio_no_power_%28balanced_brightness%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1898/02/07/archives/cuban-autonomist-regime-jose-maria-galvez-president-of-the-cabinet.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/USS_Constitution_fires_a_17-gun_salute.jpg/1280px-USS_Constitution_fires_a_17-gun_salute.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: CAPT. SIGSBEE'S NARRATIVE; THE MAINE BLOWN UP; MINISTER DE LOME IS OUT.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.158
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1941,
+        "month": 12
+      },
+      "stories": [
+        {
+          "headline": "ENEMY PAST IPOH; Vital Road-Rail Center 290 Miles From Goal Claimed by Tokyo JUNGLE FIGHTING IS FIERCE Japanese Losses Called Huge -- Invaders Also Gain in East -- Kluang Airport Raided ENEMY PAST IPOH IN MALAYA DRIVE",
+          "summary": "Domei repts civilians evacuated from Perak Prov to Singapore",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chin_Peng_%28portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1941/12/30/archives/enemy-past-ipoh-vital-roadrail-center-290-miles-from-goal-claimed.html"
+        },
+        {
+          "headline": "50 BILLION A YEAR IS SET BY PRESIDENT AS OUR WAR OUTLAY; Half of National Income in Next Fiscal Year Will Go to Arms Production, He States HE OVERHAULS ALL PLANS Stepped Up From Present 20% of Income -- He Hints Arms for Kamchatka, Near Tokyo PRESIDENT TO ASK 50 BILLIONS A YEAR",
+          "summary": "Roosevelt states expenditures will reach 50% of natl income by",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USMC-00162_Boy_Scouts_at_Camp_Tama.jpg/1280px-USMC-00162_Boy_Scouts_at_Camp_Tama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1941/12/31/archives/50-billion-a-year-is-set-by-president-as-our-war-outlay-half-of.html"
+        },
+        {
+          "headline": "GUAM BOMBED; ARMY SHIP IS SUNK; U.S. Fliers Head North From Manila -- Battleship Oklahoma Set Afire by Torpedo Planes at Honolulu 104 SOLDIERS KILLED AT FIELD IN HAWAII President Fears 'Very Heavy Losses' on Oahu -- Churchill Notifies Japan That a State of War Exists Japan Starts War on U.S.; Hawaii and Guam Bombed",
+          "summary": "Radio and cable outgoing messages censored as result of U S-Japanese war entry; Defense Communications Bd bans amateur radio station activity without special permit",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Schlacht_am_Wei%C3%9Fen_Berg_C-K_063.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1941/12/08/archives/guam-bombed-army-ship-is-sunk-us-fliers-head-north-from-manila.html"
+        },
+        {
+          "headline": "GREEN AND MURRAY TAKE JOINT ACTION FOR LABOR IN WAR; Rival Union Chiefs Talk With Secretary Perkins on New Board to Be Set Up SHE EXPECTS ORDER SOON Selection by President Is Held Likely This Week -- Board of Twelve May Be Chosen GREEN AND MURRAY TAKE JOINT ACTION",
+          "summary": "Sec Perkins conf with Murray and Green; sees early apptmt of War Labor Bd; exec order issued calling for bd of 12; procedure method drafted",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/North_American_F-86D-5_USAF_in_flight.jpg/1280px-North_American_F-86D-5_USAF_in_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1941/12/30/archives/green-and-murray-take-joint-action-for-labor-in-war-rival-union.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chin_Peng_%28portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: ENEMY PAST IPOH; 50 BILLION A YEAR IS SET BY PRESIDENT AS OUR WAR OUTLAY; GUAM BOMBED.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.635
+      }
+    }
+  ]
+}
