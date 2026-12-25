@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:27:17.992666+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 2011,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "Data Show Bin Laden Plots; C.I.A. Hid Near Raided House",
+          "summary": "Seized documents prompted U.S. officials to issue a warning that Al Qaeda had considered attacks on U.S. railroads. The C.I.A. also had Bin Laden’s compound under surveillance.",
+          "image": "https://static01.nyt.com/images/2011/05/07/world/07pakistan2-span/07pakistan2-span-articleLarge-v2.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2011/05/06/world/asia/06intel.html"
+        },
+        {
+          "headline": "Malick’s Film Adds a Dose of Sincerity to the Festivities",
+          "summary": "In “The Tree of Life” Terrence Malick takes a direct approach in asking some big questions.",
+          "image": "https://static01.nyt.com/images/2011/05/17/arts/JPMALICK/JPMALICK-articleLarge.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2011/05/17/movies/terrence-malick-asks-big-questions-in-the-tree-of-life.html"
+        },
+        {
+          "headline": "For Obama, Big Rise in Poll Numbers After Bin Laden Raid",
+          "summary": "A majority now approves of the president’s overall job performance, as well as his handling of foreign policy, according to the latest New York Times/CBS News poll.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/2011/05/05/us/politics/05poll.html"
+        },
+        {
+          "headline": "Next for ‘Survivor’ Producer: Bible-Based Scripted Drama",
+          "summary": "Mark Burnett, reality-television producer extraordinaire, will step into the realm of scripted drama with the development of a 10-hour series of biblical stories for the History Channel.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cptvdisplay.jpg/1280px-Cptvdisplay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2011/05/24/arts/television/reality-tv-producer-mark-burnett-tackles-the-bible.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2011/05/07/world/07pakistan2-span/07pakistan2-span-articleLarge-v2.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Data Show Bin Laden Plots; Malick’s Film Adds a Dose of Sincerity to the Festivities; For Obama, Big Rise in Poll Numbers After Bin Laden Raid.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.866
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 2017,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "Trump Received Unsubstantiated Report That Russia Had Damaging Information About Him",
+          "summary": "The material was considered so potentially explosive that the intelligence agencies decided that the president and the president-elect needed to be told and that the agencies were actively investigating it.",
+          "image": "https://static01.nyt.com/images/2017/01/11/us/11intel/11intel-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/10/us/politics/donald-trump-russia-intelligence.html"
+        },
+        {
+          "headline": "Workers Say Andrew Puzder Is ‘Not the One to Protect’ Them, but He’s Been Chosen To",
+          "summary": "Donald J. Trump’s pick for labor secretary may soon be tasked with enforcing the very rules his company has been accused of violating.",
+          "image": "https://static01.nyt.com/images/2017/01/13/us/13PUZDER-3/13PUZDER-3-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/15/us/politics/andrew-puzder-labor-secretary.html"
+        },
+        {
+          "headline": "Megyn Kelly’s Jump to NBC From Fox News Will Test Her, and the Networks",
+          "summary": "Ms. Kelly’s departure from Fox News will test her ability to connect with a broader audience, but the most significant implications concern the larger television news industry.",
+          "image": "https://static01.nyt.com/images/2017/01/04/business/04kelly1/04kelly1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/03/business/media/megyn-kelly-nbc-fox-news.html"
+        },
+        {
+          "headline": "Comey Letter on Clinton Email Is Subject of Justice Dept. Inquiry",
+          "summary": "The department’s inspector general will look into James B. Comey’s hotly debated decision to inform Congress about a new review of the Hillary Clinton email case.",
+          "image": "https://static01.nyt.com/images/2017/01/13/us/13comey/13comey-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2017/01/12/us/politics/james-comey-fbi-inspector-general-hillary-clinton.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2017/01/11/us/11intel/11intel-superJumbo.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Trump Received Unsubstantiated Report That Russia Had Damaging Information About Him; Workers Say Andrew Puzder Is ‘Not the One to Protect’ Them, but He’s Been Chosen To; Megyn Kelly’s Jump to NBC From Fox News Will Test Her, and the Networks.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.92
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 2013,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "2nd Bombing Suspect Caught After Frenzied Hunt Paralyzes Boston",
+          "summary": "The teenage suspect in the Boston Marathon bombings, Dzhokhar A. Tsarnaev, was taken into custody in Watertown, Mass., after a search that left his brother dead and the Boston area virtually shut down.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg/1280px-US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2013/04/20/us/boston-marathon-bombings.html"
+        },
+        {
+          "headline": "From Wrinkles to Rap, a Rock Award’s Shifting Cast ",
+          "summary": "Randy Newman, Public Enemy and Quincy Jones were among the honorees Thursday night at the Rock and Roll Hall of Fame’s induction ceremony in Los Angeles.",
+          "image": "https://static01.nyt.com/images/2013/04/20/arts/20INDUCTION/20INDUCTION-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2013/04/20/arts/music/rock-hall-of-fame-embraces-randy-newman-public-enemy-and-others.html"
+        },
+        {
+          "headline": "In Gun Bill Defeat, a President’s Distaste for Twisting Arms",
+          "summary": "The White House defended President Obama’s efforts on gun violence, but he has long struggled to master his relationship with Congress.",
+          "image": "https://static01.nyt.com/images/2013/04/23/us/jp23OBAMA1/jp23OBAMA1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2013/04/23/us/politics/in-gun-bill-defeat-a-president-who-hesitates-to-twist-arms.html"
+        },
+        {
+          "headline": "Same Story, Different Screens: A Video Game That’s Also a Series",
+          "summary": "The video game Defiance and the television series of the same title were created in a collaboration between the Syfy network and Trion Worlds, a gaming company.",
+          "image": "https://static01.nyt.com/images/2013/04/09/arts/defiance1/defiance1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2013/04/09/arts/video-games/defiance-both-a-tv-series-and-a-video-game.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg/1280px-US_Navy_030502-N-8497H-015_Sailors_aboard_USS_Abraham_Lincoln_%28CVN_72%29_man_the_rails_as_the_ship_pulls_into_NAS_North_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: 2nd Bombing Suspect Caught After Frenzied Hunt Paralyzes Boston; From Wrinkles to Rap, a Rock Award’s Shifting Cast; In Gun Bill Defeat, a President’s Distaste for Twisting Arms.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.893
+      }
+    }
+  ]
+}
