@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:55:44.636257+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1989,
+        "month": 11
+      },
+      "stories": [
+        {
+          "headline": "EAST GERMANS FLOOD THE WEST, MOST TO REJOICE, THEN GO HOME; KOHL AND KRENZ AGREE TO MEET",
+          "summary": "LEAD: A million East Germans streamed into West Berlin and West Germany today on foot and by car, subway and train, many passing through border crossings so new that the paint was not yet dry. More important for East Germany, most were going back.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Westernwall2.jpg/1280px-Westernwall2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1989/11/12/world/clamor-east-open-frontier-east-germans-flood-west-most-rejoice-then-go-home-kohl.html"
+        },
+        {
+          "headline": "Western Europe Pledges Aid",
+          "summary": "LEAD: At an impromptu summit meeting called by France, the European Community pledged aid to East bloc countries that move toward democracy and agreed to set up a bank for low-interest loans to those nations. Page 28.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hang_Seng_Index.png/1280px-Hang_Seng_Index.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1989/11/19/world/western-europe-pledges-aid.html"
+        },
+        {
+          "headline": "WILDER SEEMS VIRGINIA WINNER, FLORIO IN; VOTERS, 5-4, APPROVE NEW YORK CHARTER; First Black Governor, If Recount Upholds Vote",
+          "summary": "LEAD: L. Douglas Wilder appeared to have eked out a narrow victory for the governorship of Virginia today, on the basis of almost complete but unofficial returns.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1989/11/08/us/dinkins-defeats-giuliani-close-race-wilder-seems-virginia-winner-florio-voters-5-037689.html"
+        },
+        {
+          "headline": "POSTINGS: Reverse Mortgages and Repairs; New Help for Older Homeowners",
+          "summary": "LEAD: Two government programs announced this month offer loans and grants to older homeowners having low incomes or housing problems or both. In Washington, the Federal National Mortgage Association, known as Fannie Mae, made available for the first time about $200 million in guaranteed funds for 2,500 so-called reverse mortgages to be insured by the Federal Housing Administration.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Worker_home_from_1911_in_Helsinki.jpg/1280px-Worker_home_from_1911_in_Helsinki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1989/11/12/realestate/postings-reverse-mortgages-and-repairs-new-help-for-older-homeowners.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Westernwall2.jpg/1280px-Westernwall2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: EAST GERMANS FLOOD THE WEST, MOST TO REJOICE, THEN GO HOME; Western Europe Pledges Aid; WILDER SEEMS VIRGINIA WINNER, FLORIO IN.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 1.0
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1886,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "RIOTING AND BLOODSHED IN THE STREETS OF CHICAGO.; POLICE MOWED DOWN WITH DYNAMITE. STRIKERS KILLED WITH VOLLEYS FROM REVOLVERS. THE SLAUGHTER FOLLOWING AN ANARCHIST MEETING--TWELVE POLICEMEN DEAD OR DYING--THE NUMBER OF KILLED OR INJURED CIVILIANS UNKNOWN BUT VERY LARGE--THE BRAVERY OF THE POLICE FORCE.",
+          "summary": "Riot by Anarchists; 100 Killed and Wounded",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/D.C._riot._April_%2768._Aftermath_19733v.jpg/1280px-D.C._riot._April_%2768._Aftermath_19733v.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1886/05/05/archives/rioting-and-bloodshed-in-the-streets-of-chicago-police-mowed-down.html"
+        },
+        {
+          "headline": "THE DISPUTE WITH CANADA; CONGRESSMEN EXCITED BY THE SEIZURE OF THE ADAMS. MEASURES OFFERED IN BOTH HOUSES LOOKING TO PROMPT RETALIATION--SENATOR LOGAN'S PENSION HOBBY.",
+          "summary": "Seized for Fishing in Canadian Waters",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1886/05/11/archives/the-dispute-with-canada-congressmen-excited-by-the-seizure-of-the.html"
+        },
+        {
+          "headline": "GREEK PORTS BLOCKADED; THE ENTIRE COAST HELD BY THE EUROPEAN FLEET. NO VESSELS ALLOWED TO DEPART--THE KING REFUSES THE CABINET'S RESIGNATION--ENTHUSIASM FOR WAR.",
+          "summary": "Blockade by European Fleets",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cathedral_Saint_Alexander_Nevsky_%2823997180108%29.jpg/1280px-Cathedral_Saint_Alexander_Nevsky_%2823997180108%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1886/05/10/archives/greek-ports-blockaded-the-entire-coast-held-by-the-european-fleet.html"
+        },
+        {
+          "headline": "A GREAT LOSS OF LIFE; EFFECTS OF A VIOLENT STORM IN KANSAS CITY. THE COURT HOUSE AND OTHER BUILDING DEMOLISHED TWENTY LIVES KNOWN TO HAVE BEEN LOST AND SEVERAL PERSONS SERIOUSLY AND SOME FATALLY INJURED.",
+          "summary": "Rainstorm at Kansas City; Twenty Lives Lost",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/1280px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1886/05/12/archives/a-great-loss-of-life-effects-of-a-violent-storm-in-kansas-city-the.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/D.C._riot._April_%2768._Aftermath_19733v.jpg/1280px-D.C._riot._April_%2768._Aftermath_19733v.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: RIOTING AND BLOODSHED IN THE STREETS OF CHICAGO.; THE DISPUTE WITH CANADA; GREEK PORTS BLOCKADED.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.125
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1937,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "WRECKAGE VIEWED; Naval Survey Will Be Limited to Interests of Government; TWO OTHER INQUIRIES; Department of Commerce Will Study Cause of Accident to the HindenBurg; REICH GROUP ON WAY HERE; Sabotage Theory Discarded --Passenger and Officer Succumb to Injuries",
+          "summary": "sees sabotage possibility",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Titanic_wreck_bow.jpg/1280px-Titanic_wreck_bow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1937/05/09/archives/wreckage-viewed-naval-survey-will-be-limited-to-interests-of.html"
+        },
+        {
+          "headline": "CABINET IN SESSION; All German Navy Craft Wait With Steam Up for Instructions LONDON MEETING CALLED Non - Intervention Group to Consider Safety Measures for Warships Off Spain SPANISH LINER IS SUNK Vessel With Heavy Passenger List Is Torpedoed by Rebel Submarine Off Barcelona \"Measures\" Not Divulged TEXT OF COMMUNIQUE SPANISH BOMBING STIRS THE REICH Serious Crisis for Reich Demand on London Likely News of Bombing Delayed Ambassador Davies Visits Parents' Home in Wales European Action Demanded Valencia Officials Silent Battleship Reaches Gibraltar Rebels Torpedo a Liner",
+          "summary": "illus of Tlalpujahua",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1937/05/31/archives/cabinet-in-session-all-german-navy-craft-wait-with-steam-up-for.html"
+        },
+        {
+          "headline": "YOUNGSTOWN STEEL MILLS WILL CLOSE, IF MEN STRIKE, UNTIL THEY ASK JOBS BACK; SEEK A 'SHOWDOWN' Two Independents Plan to End Threat of Closed Shop Now UNION IS NOT ASKING ONE But Republic and Youngstown Sheet and Tube Bar Contract as Opening Wedge DISCRIMINATION CHARGED S. W. O. C. Asserts Union Men Suffer Lay-Offs--Walkout Is Held 'Inevitable' Day's Strike Developments Talk of Steel Shutdown 33,000 in Youngstown 2 STEEL COMPANIES PLAN 'SHOWDOWN' Conditions Held Different Prepared for Strike Discrimination Charged 'PEACE OR WAR' IN VOTE S. W. O. C. Leaders Stress Issue in Jones & Laughlin Ballot",
+          "summary": "SWOC stresses peace or war as slogan in J & L vote",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1937/05/18/archives/youngstown-steel-mills-will-close-if-men-strike-until-they-ask-jobs.html"
+        },
+        {
+          "headline": "ROYAL TITLE DENIED TO WINDSOR'S BRIDE; King Orders That Mrs. Warfield Shall Not Be Styled as 'Her Royal Highness' VICTORIA SET PRECEDENT Ministers Gave 'Advice' in the Recognition of Status to Duke, but Excluding His Wife Emphasis on Word \"Only\" ROYAL TITLE DENIED TO WINDSOR'S BRIDE Victory for Court Group Ministerial Responsibility Vagueness on Old Document Act Will Stop Speculation EDWARD ANGERED BY NEWS Refuses to Accept Defeat as Final, Associate Reports DUKE RE-ENGAGES DRIVER Reported to Have Phoned Him to Serve on Wedding Trip",
+          "summary": "Re-engaged as chauffeur by Duke of Windsor",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1937/05/29/archives/royal-title-denied-to-windsors-bride-king-orders-that-mrs-warfield.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Titanic_wreck_bow.jpg/1280px-Titanic_wreck_bow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: WRECKAGE VIEWED; CABINET IN SESSION; YOUNGSTOWN STEEL MILLS WILL CLOSE, IF MEN STRIKE, UNTIL THEY ASK JOBS BACK.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.663
+      }
+    }
+  ]
+}
