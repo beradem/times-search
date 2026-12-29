@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:21:07.166481+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 2008,
+        "month": 9
+      },
+      "stories": [
+        {
+          "headline": "Talks Implode During a Day of Chaos; Fate of Bailout Plan Remains Unresolved",
+          "summary": "Partisan presidential politics seemed to trample what had been exceedingly delicate Congressional negotiations over the $700 billion bailout package.",
+          "image": "https://static01.nyt.com/images/2008/09/25/business/26abush4_600.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2008/09/26/business/26bailout.html"
+        },
+        {
+          "headline": "A.I.G. Is Still Profitable, With a Wide Array of Enterprises",
+          "summary": "The great assortment of assets at the American International Group reflects the determination of Maurice R. Greenberg, the man who built A.I.G. into an empire spanning the globe.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stocks_%26_Bonds.jpg/1280px-Stocks_%26_Bonds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2008/09/17/business/17aig.html"
+        },
+        {
+          "headline": "Savings and Loan Crisis May Be Guide for Bank Bailout",
+          "summary": "The Resolution Trust Corporation, which helped to sort out the S.&L. debacle, found itself dealing with people trying to game the system to their financial advantage.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/London.bankofengland.arp.jpg/1280px-London.bankofengland.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2008/09/29/business/29rtc.html"
+        },
+        {
+          "headline": "Dubious Claims in Obama’s Ads Against McCain, Despite Vow of Truth",
+          "summary": "Despite a vow of truth, Barack Obama’s latest ads match the misleading nature of some of John McCain’s spots.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dmitry_Medvedev_official_large_photo_-5.jpg/1280px-Dmitry_Medvedev_official_large_photo_-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2008/09/26/us/politics/26ads.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2008/09/25/business/26abush4_600.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Talks Implode During a Day of Chaos; A.I.G. Is Still Profitable, With a Wide Array of Enterprises; Savings and Loan Crisis May Be Guide for Bank Bailout.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.489
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1947,
+        "month": 4
+      },
+      "stories": [
+        {
+          "headline": "COOPER IS STAR; His Single Sends Home Deciding Tally for the Giants in Fifth MIZE AND RIGNEY CONNECT Homers Account for 3 Runs Against Brooks -- Victory on Mound to Voiselle GIANTS CONQUER DODGERS BY 4-3 DODGER NEWCOMER SHOWS SPEED ON THE BASEPATHS TO GET SINGLE ",
+          "summary": "By way of demonstrating that their sudden flair for belting home runs was something more than an opening-day flash in the pan, the Giants touched off two more gaudy shots at the Polo Grounds yesterday.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Charlie_Cooper_on_MTV_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1947/04/20/archives/cooper-is-star-his-single-sends-home-deciding-tally-for-the-giants.html"
+        },
+        {
+          "headline": "'MORALE WRECKING' OF PHONE UNIONISTS LAID TO U. S. CHIEFS; Counsel Says Schwellenbach Had Stated That NFTW Was 'Weak' and Near 'Collapse' MINERS DONATE $100,000 Labor Department Will Hold 'Intensive Conferences' With View to Quick Settlement U. S. CHIEFS SCORED BY PHONE UNIONIST $100,000 FROM UMW FOR PHONE UNION",
+          "summary": "Labor Dept completes plans for intensive confs; Mayer charges Schwellenbach and Gibson seek to break strike; Schwellenbach silent; UMWA lends $100,000; W Smallwood and C W Werkau view check, illus; Mayer claims WE is not State rate regulated yet resists wage demand",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/1280px-Telefon_BW_2012-02-18_13-44-32.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1947/04/25/archives/morale-wrecking-of-phone-unionists-laid-to-u-s-chiefs-counsel-says.html"
+        },
+        {
+          "headline": "BASIC, WIDER CUTS IN PRICES SOUGHT TO FIGHT INFLATION; ' Newburyport Plan' Held Good So Far as It Goes but More Are Urged to Adopt It ITS EFFECTS ARE STUDIED Senator Flanders Assays It as La Guardia Calls Praise for It 'Childish, Stupid' More Drastic Price-Cutting Urged In the Fight to Ward Off Inflation",
+          "summary": "joint com to consider Econ Advisers Council repts plans Newburyport plan survey; L H Keyserling and F H LaGuardia demand more permanent plans, radio ss; Newburyport sends price-cut plea to Macy's; plan spreads",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1947/04/28/archives/basic-wider-cuts-in-prices-sought-to-fight-inflation-newburyport.html"
+        },
+        {
+          "headline": "HOUSE GROUP VOTES BILL TO END STRIKES BY COURT INJUNCTION; Measure Would Empower U.S. to Halt Such Tie-Ups as That Threatened by Phone Union EARLY PASSAGE IS PRESSED A.T.&T. Long Lines Here Lays In Food, Cots, Anticipating Walkout Monday at 6 A. M. LINE IS BUSY AS TELEPHONE OPERATORS VOTE ON STRIKE HOUSE GROUP VOTES ANTI-STRIKE BILL",
+          "summary": "House Labor Com approves Hartley bill empowering Govt to end strikes by injunction; Sen Labor Com has no such bill in prospect",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/George_Catlett_Marshall%2C_general_of_the_US_army_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1947/04/03/archives/house-group-votes-bill-to-end-strikes-by-court-injunction-measure.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Charlie_Cooper_on_MTV_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: COOPER IS STAR; 'MORALE WRECKING' OF PHONE UNIONISTS LAID TO U. S. CHIEFS; BASIC, WIDER CUTS IN PRICES SOUGHT TO FIGHT INFLATION.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.731
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1869,
+        "month": 5
+      },
+      "stories": [
+        {
+          "headline": "EAST AND WEST.; Completion of the Great Line Spanning the Continent The Closing Work and Ceremonies at Promontory Summit. The News Flashed by Telegraph Simultaneously Over the Country. Rejoinings of the Metropolis at the Completion of the Enterprise. Celebrations in Chicago, Philadelphia and Other Cities. The Work Accomplished-Ceremonics at Promontory Summit. Announcement in Washington of the Completion of the Road-Scene in the Telegraph Office. Rejoicing in This City--The Booming of Cannon and Chiming of Bells--Magnificent Thanksgiving Services at Old Trinity--Address by Rev. Dr. Vinton--Congratulatory Dispatches to San Francisco by Mayor Hall and the Chamber of Commerce. The Southern Pacific--Meeting of Directors at St. Louis. Celebrations in Chicago, Philadelphia, Buffalo and Other Places. At the City Hall.",
+          "summary": "Pacific Road; Ceremonies on Completion",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1869/05/11/archives/east-and-west-completion-of-the-great-line-spanning-the-continent.html"
+        },
+        {
+          "headline": "DECORATION DAY; Floral Tributes to the Memory of the Union Dead Ceremonies at the National Cemetery at Washington Oration of General Butler at Gloucester, Mass Observances at Arlington--Presence of the President and Heads of Departments--Ceremonies at the \"Tomb of the Unknown\"--Oration of Hon. S. S. Fisher The Ceremonies at Gloucester--Oration of General B. F. Butler--His Eulogy of the Soldiers--Reference to Political Questions--The Alabama Claims Question--Furious Attack on England At Boston and Vicinity In Providence, R. C.--Parade of Veterans--Tolling of the City Bells In Philadelphia--Gathering in Independence Square--Procession of Children--Services in Concert Hall In Carlisle, Penn At Huntingdon, Penn.--Children's Observances At Knoxville, Tenn.-- Five Thousand Persons in Attendance--The Addresses At Richmond, Va At Cincinnati In Toledo, Ohio In Columbus, Ohio At Detroit, Mich In Newark, N. J. --Observances at Fairmount Cemetery At Flushing-Decorations of the Mounment to the Flushing Heroes",
+          "summary": "Celebration at Arlington and elsewhere",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1869/05/30/archives/decoration-day-floral-tributes-to-the-memory-of-the-union-dead.html"
+        },
+        {
+          "headline": "EUROPE.; Letters from Our Correspondents in London, Madrid and Florence Our Relations with England---Effects of Mr. Sumner's Speech The Warwickshire Scandal--- Sad Revelations Important and Interesting Debates in the Spanish Cortes The subjoined letters from our European correspondents present an interesting summary of political, social and Industrial affairs in the old world The Debate on the Irish Church Bill-Summary of the Views of Leading Statesmen on the Question-Sharp Debate on the Maynooth Endowment clause Labors of the Ministry--The Case of the Mayor of Cork--The Pacific Railroad The Debates on the Constitution--Another Great Orator Developed--Thrilling Souvenirs of the Inquisition--The Separation of Church and State--Impotent Fury of the Clergy Parties in the Chamber--The New Fusion--Proposed Reconstruction of the Ministry--The Sub-Alpine Tunnel and the Suez Canal--the Alabama Question--King Victor Emmanuel Assurances of an American Citizen to the English People--Letter From Senator Grimes, of lowa",
+          "summary": "Florence Letter",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1869/05/28/archives/europe-letters-from-our-correspondents-in-london-madrid-and.html"
+        },
+        {
+          "headline": "Our Trouble with England--Mr. Summer's Speech--The Administration.",
+          "summary": "Alabama Claims; Mr. Sumner's Speech",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_%28cropped%29.jpg/1280px-MODIS_-_Great_Britain_-_2012-06-04_during_heat_wave_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1869/05/26/archives/our-trouble-with-englandmr-summers-speechthe-administration.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: EAST AND WEST.; DECORATION DAY; EUROPE..",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.19
+      }
+    }
+  ]
+}
