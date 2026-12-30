@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:47:20.275979+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1987,
+        "month": 10
+      },
+      "stories": [
+        {
+          "headline": "Market Turmoil; STOCKS FALL 156, LOSS OF 8%, AFTER BIG SELL OFFS ABROAD; JOINT TALKS ON DEFICIT BEGIN",
+          "summary": "LEAD: A new wave of pessimism overwhelmed Wall Street yesterday, prompting another big selloff in stocks.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Stock_Market_April_5_2025_3_Months.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1987/10/27/business/market-turmoil-stocks-fall-156-loss-8-after-big-sell-offs-abroad-joint-talks.html"
+        },
+        {
+          "headline": "Perilous Economic Cures; Some Experts See Tax Increases and Cuts In Spending by U.S. as Spurs to Recession",
+          "summary": "LEAD: Just when President Reagan and Congressional leaders have at last started moving toward a compromise on measures to reduce the Federal budget deficit by at least $23 billion next year, with the logjam apparently broken by the stock market plunge, an unlikely alliance of normally warring economists is warning that shrinking the deficit by raising taxes and cutting",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stocks_%26_Bonds.jpg/1280px-Stocks_%26_Bonds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1987/10/28/business/perilous-economic-cures-some-experts-see-tax-increases-cuts-spending-us-spurs.html"
+        },
+        {
+          "headline": "9-5 PANEL VOTE AGAINST BORK SENDS NOMINATION TO SENATE AMID PREDICTIONS OF DEFEAT",
+          "summary": "LEAD: The Senate Judiciary Committee voted 9 to 5 today against the nomination of Judge Robert H. Bork to the Supreme Court, and both supporters and opponents predicted his rejection by the full Senate if President Reagan continues to insist on a vote.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ronald_Reagan_with_his_mother_Nelle_1950_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1987/10/07/us/9-5-panel-vote-against-bork-sends-nomination-senate-amid-predictions-defeat.html"
+        },
+        {
+          "headline": "Carnation Settles Shareholder Suit for $13 Million",
+          "summary": "LEAD: The Carnation Company announced yesterday that it had agreed to pay $13 million to settle a lawsuit contending that company officials had issued false statements about negotiations when the food-products company was acquired by Nestle S.A. in.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1987/10/10/business/carnation-settles-shareholder-suit-for-13-million.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Stock_Market_April_5_2025_3_Months.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: Market Turmoil; Perilous Economic Cures; 9-5 PANEL VOTE AGAINST BORK SENDS NOMINATION TO SENATE AMID PREDICTIONS OF DEFEAT.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.998
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1991,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "WAR IN THE GULF: The Overview; IRAQIS FIRE MISSILES AT ISRAELI CITIES AFTER SECOND DAY OF ALLIED BOMBING; U.S. DISCOURAGES AN ISRAELI RESPONSE",
+          "summary": "After a day of allied successes in the war against Iraq, Baghdad struck back today with missile attacks on Israel and Saudi Arabia. Preliminary reports indicated that seven Iraqi missiles hit Israel, and there were reports of injuries but no deaths. The missiles did not appear to be armed with chemical warheads.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg/1280px-USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1991/01/18/world/war-gulf-overview-iraqis-fire-missiles-israeli-cities-after-second-day-allied.html"
+        },
+        {
+          "headline": "Mideast Crisis Threatens Unlikely Victim: Junk Mail",
+          "summary": "The prospect of war in the Persian Gulf may have one unlikely beneficiary: the nation's overstuffed mailboxes. Many direct marketing consultants say they are advising their clients to postpone plans to send out junk mail until after, the date when the United Nations has authorized the use of force to end Iraq's occupation of Kuwait. January is normally a peak month for mailing magazine subscription solicitations, catalogues and sweepstakes. But the consultants say they are deferring to a debated piece of direct marketing folklore that originated on,, the day President Kennedy was assassinated: Never send junk mail into the face of a national crisis, or you risk losing your customers to the television screen.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1991/01/09/business/mideast-crisis-threatens-unlikely-victim-junk-mail.html"
+        },
+        {
+          "headline": "Military Contractors Struggle as Rules of the Game Change",
+          "summary": "A recent effort by the Navy and two of its largest contractors to save the troubled A-12 warplane is the clearest illustration yet of how policies intended for the arms buildup of the 's are haunting the military and its suppliers in an era of declining budgets. Even before they absorb the full impact of the coming shrinkage of the nation's combat forces, military contractors are reeling. They are victims of their own overly optimistic business projections and harsh terms imposed by the Pentagon in the last decade in an ill-fated attempt to hold down costs. Policies Built by $500 Hammers The builders of the A-12, for example, the McDonnell Douglas Corporation and the General Dynamics Corporation, agreed to develop the plane for a predetermined price, a condition of the contract. As in other fixed-price arrangements, the contractors ran into unforeseen technical problems that led to expenses far higher than the value of the contract, more than $1 billion higher with the A-12.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1991/01/06/us/military-contractors-struggle-as-rules-of-the-game-change.html"
+        },
+        {
+          "headline": "The Incessant Lure of Kuwait's Oil",
+          "summary": "Kuwaiti oil is, after all, the immediate prize of the Persian Gulf crisis. But the oil was never supposed to be there. The world's great experts insisted that Kuwait would be dry of it, and the timing of its discovery was the peculiar result of the obsessions of a mining engineer from New Zealand and a noodle vendor in Japan. Thereafter, the development and shifting ownership of Kuwaiti oil embody much of the story of world oil -- from the end of World War I to the ticking clock of the current conflict with Iraq. The New Zealander, Frank Holmes, had knocked around the world for years as a mining engineer before ending up in World War I as a quartermaster in the British Army with the rank of major. On a beef-buying expedition to Ethiopia, he heard from Arab traders about oil seepages along the Arabian side of the Persian Gulf. His interest was piqued. Then, while stationed in Basra in what had not yet become Iraq, he learned of the oil production in neighboring Persia -- now Iran -- where the first successful well in the Middle East had been drilled in.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kuwait_City_Skyline_1.jpg/1280px-Kuwait_City_Skyline_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1991/01/13/business/forum-the-incessant-lure-of-kuwait-s-oil.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg/1280px-USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: WAR IN THE GULF: The Overview; Mideast Crisis Threatens Unlikely Victim: Junk Mail; Military Contractors Struggle as Rules of the Game Change.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 1.0
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1945,
+        "month": 8
+      },
+      "stories": [
+        {
+          "headline": "FOE'S ENVOYS CONFER IN MANILA; ASK SWIFT DISARMING OF JAPAN; WAINWRIGHT FOUND WELL IN CAMP; STEPS OF DEFEAT: JAPANESE ENVOYS ARRIVING IN MANILA FOE'S EMISSARIES CONFER IN MANILA New Yorkers Among Guards U.S. Silent on Kuriles",
+          "summary": "Heads MacArthur reprs, Jap surrender conf at Manila",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Order_of_Sikatuna.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/08/20/archives/foes-envoys-confer-in-manila-ask-swift-disarming-of-japan.html"
+        },
+        {
+          "headline": "POTSDAM TERMS ACCEPTED, DOMEI SAYS; An Imperial Message Is Forthcoming Soon,' Official News Agency Reports in Broadcast at 1:49 A.M. DISCLOSES LONG SESSION BY CABINET FCC Monitors Hear Code Dispatch Being Sent by Japanese to Switzerland--Washington Began to Suspect 'Stalling' Message to Switzerland Heard Cheering Greets Report in Guam Capital Awaited Reply All Day DOMEI ANNOUNCES FOE'S SURRENDER Japanese End Vigil Swiss Blame Japanese",
+          "summary": "all-day vigil cited",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/08/14/archives/potsdam-terms-accepted-domei-says-an-imperial-message-is.html"
+        },
+        {
+          "headline": "ARMED ESCORT SET; 350 Planes Will Carry Troops to an Airfield Southwest of Tokyo JAPAN REPORTS TYPHOON Says Storm in Kanto District Has Delayed Preparations for Entry of Allies Ships to Begin Disarmament Asks for Data on Newsmen Five Exceptions Requested 7,500 SKY TROOPS TO LAND IN JAPAN JAPAN WARNED ON CLASHES Home Ministry Issues Instructions to People During Occupation",
+          "summary": "gives up post of War Min",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1945/08/24/archives/armed-escort-set-350-planes-will-carry-troops-to-an-airfield.html"
+        },
+        {
+          "headline": "FRENCH ASK LOANS OF BILLION HERE; Paris Officials Reveal Request as de Gaulle and Party Return by Plane TOP PRIORITY ALSO SOUGHT France Wants Credits Given in Three Parts, as Well as Aid in Reconstruction Believe Air Is Cleared No Pledge on Third Loan",
+          "summary": "French reptd disappointed at US plan to distribute captured gold among liberated countries in proportion to losses",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Anterior_cruciate_ligament_repair_3_legend.jpg/1280px-Anterior_cruciate_ligament_repair_3_legend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1945/08/31/archives/french-ask-loans-of-billion-here-paris-officials-reveal-request-as.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Order_of_Sikatuna.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: FOE'S ENVOYS CONFER IN MANILA; POTSDAM TERMS ACCEPTED, DOMEI SAYS; ARMED ESCORT SET.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.697
+      }
+    }
+  ]
+}
