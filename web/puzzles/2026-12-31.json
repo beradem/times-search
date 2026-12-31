@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:10:22.041943+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1986,
+        "month": 1
+      },
+      "stories": [
+        {
+          "headline": "THE SHUTTLE EXPLODES: 6 IN CREW AND HIGH-SCHOOL TEACHER ARE KILLED 74 SECONDS AFTER LIFTOFF",
+          "summary": "The space shuttle Challenger exploded in a ball of fire shortly after it left the launching pad today, and all seven astronauts on board were lost. The worst accident in the history of the American space program, it was witnessed by thousands of spectators who watched in wonder, then horror, as the ship blew apart high in the air. Flaming debris rained down on the Atlantic Ocean for an hour after the explosion, which occurred just after 11:39 A.M. It kept rescue teams from reaching the area where the craft would have fallen into the sea, about 18 miles offshore. It seemed impossible that anyone could have lived through the terrific explosion 10 miles in the sky, and officials said this afternoon that there was no evidence to indicate that the five men and two women aboard had survived. No Ideas Yet as to Cause There were no clues to the cause of the accident. The space agency offered no immediate explanations, and said it was suspending all shuttle flights indefinitely while it conducted an inquiry. Officials discounted speculation that cold weather at Cape Canaveral or an accident several days ago that slightly damaged insulation on the external fuel tank might have been a factor.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1986/01/29/us/shuttle-explodes-6-crew-high-school-teacher-are-killed-74-seconds-after-liftoff.html"
+        },
+        {
+          "headline": "FINANCIAL CORP. REPORTS EARNINGS OF $97 MILLION",
+          "summary": "The Financial Corporation of America reported today that it earned $97 million, or $2.58 a share, in the fourth quarter, giving it an overall profit in of $53.3 million. Analysts said the results indicated the progress the nation's largest thrift company has made after its record loss in of $590.5 million. Financial Corporation also said it had agreed in principle to settle class action suits based on charges of misleading financial reporting when the company was under different management. In August Federal regulators disapproved of Finacical Corporation's accounting methods and forced the company to restate income figures as substantial losses. That touched off a run on deposits, and the company has since been fighting for its life. Under the settlement, the company would issue new common stock worth between $32 million and $43 million to people who purchased Financial Corporation's securities between and.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/C_Company_2RAR_CO_reports_on_ambush_of_VC_during_Operation_Coburg.jpg/1280px-C_Company_2RAR_CO_reports_on_ambush_of_VC_during_Operation_Coburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1986/01/30/business/financial-corp-reports-earnings-of-97-million.html"
+        },
+        {
+          "headline": "U.S. WEIGHS ASSIGNING WARSHIPS TO ESCORT DUTY IN THE PERSIAN GULF",
+          "summary": "The Administration is considering assigning Navy warships to escort American merchant vessels in the Persian Gulf to prevent another boarding by armed Iranians, State Department officials said today. Administration officials acknowledged that Washington was caught off guard on Sunday when an Iranian Navy ship forced an American freighter, the President Taylor, to stop in the Gulf of Oman and submit to a search for war materiel for Iraq. When no such goods were found, the freighter was allowed to proceed to Fujaira, its desination in the United Arab Emirates. Possible Future Course A possible future course of action, officials said, would be for the United States to declare that the cargoes of American merchant ships were free of war materiel for Iraq and to authorize Navy warships to use force if necessary to keep the Iranians away. This could lead to a confrontation with the Iranians if they pressed their right to board a ship, but Administration officials said they did not believe the Iranians force the issue.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ronald_Reagan_with_his_mother_Nelle_1950_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1986/01/15/world/us-weighs-assigning-warships-to-escort-duty-in-the-persian-gulf.html"
+        },
+        {
+          "headline": "EDITORS' NOTE",
+          "summary": "A report in New York Day by Day on described a protest by a Porsche owner, Donald Schupak, who hired a picket to walk outside the two sites of Porsche-Audi Manhattan Inc. with a sign saying, ''Porsche-Audi Manhattan Does Not Honor Its Repair Warranties.'' Mr. Schupak contended that after his car had been repaired and the problem recurred, the shop failed to honor the warranty on the first repair. Mr. Schupak refused to pay for the second repair, and his car remained in the shop.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pentonvilleiso19.jpg/1280px-Pentonvilleiso19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1986/01/22/nyregion/editors-note-255186.html"
+        }
+      ],
+      "reveal_image": null,
+      "blurb": "Among the month's major headlines: THE SHUTTLE EXPLODES: 6 IN CREW AND HIGH-SCHOOL TEACHER ARE KILLED 74 SECONDS AFTER LIFTOFF; FINANCIAL CORP. REPORTS EARNINGS OF $97 MILLION; U.S. WEIGHS ASSIGNING WARSHIPS TO ESCORT DUTY IN THE PERSIAN GULF.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.999
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 1889,
+        "month": 6
+      },
+      "stories": [
+        {
+          "headline": "BURYING ITS MANY DEAD; JOHNSTOWN NOW A CITY OF MORGUES. UNKNOWN BODIES HURRIED TO UNNAMED GRAVES. THE DEATH LIST CERTAINLY 10,000-- STRINGENT MEASURES AND HARD WORK NECESSARY TO PREVENT A PESTILENCE--DISTRIBUTING THE GREAT STORES OF FOOD AND CLOTHING--THE STORY OF THE FATAL FLOOD RETOLD--THE GREAT DAMAGE BELOW THE AFFLICTED CITY. A CROWDED MORGUE. A TERRIBLE DEATH MILL.",
+          "summary": "Johnstown Flood; 10,000 Deaths",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1889/06/06/archives/burying-its-many-dead-johnstown-now-a-city-of-morgues-unknown.html"
+        },
+        {
+          "headline": "REFORM IN THE BALLOT; CONNECTICUT'S EFFORT TO SECURE IT. HEARING BEFORE THE JUDICIARY COMMITTEE YESTERDAY--THE LONG CONTEST BE FOUGHT OVER.",
+          "summary": "HARTFORD,.--The interest in the Secret-Ballot bill attracted a large attendance at the bearing this afternoon before the Judiciary Committee. The principal supporters of the measure who were heard were the Hon. Henry C. Robinson and William A. Country man of this city, Speaker John H. Perry, the Rev. Dr. Chapin of Meriden, and Representative Wolff of New-Haven. Albert H. Walker of this city appeared in behalf of an envelope system.",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1889/06/19/archives/reform-in-the-ballot-connecticuts-effort-to-secure-it-hearing.html"
+        },
+        {
+          "headline": "FORAKER WINS THE PRIZE; OHIO REPUBLICANS OFFER HIM A THIRD TERM. WORK OF THE CONVENTION DONE WITHOUT CREATING ANY BITTER ANTAGONISMS--THE TICKET NAMED. THE DEMOCRATIC OUTLOOK.",
+          "summary": "Ticket; J. B. Foraker for Governor",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1889/06/27/archives/foraker-wins-the-prize-ohio-republicans-offer-him-a-third-term-work.html"
+        },
+        {
+          "headline": "BODIES ARE EVERYWHERE; PESTILENCE THREATENED IN CONEMAUGH VALLEY. FULLY 10,000 PERSONS MUST HAVE PERISHED. DRAGGING THE CHARRED BODIES FROM THE BURNING WRECK--CORPSES FOUND IN THE MUD AND SAND--THE RESPONSIBILITY FOR THE DAM WHICH GAVE WAY--THE WHOLE COUNTRY RISING TO AID THE SUFFERERS.",
+          "summary": "Ten Thousand Drowned; Scenes; Incidents; General References",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Green_Bank_300ft_collapsed_telescope.jpg/1280px-Green_Bank_300ft_collapsed_telescope.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1889/06/04/archives/bodies-are-everywhere-pestilence-threatened-in-conemaugh-valley.html"
+        }
+      ],
+      "reveal_image": null,
+      "blurb": "Among the month's major headlines: BURYING ITS MANY DEAD; REFORM IN THE BALLOT; FORAKER WINS THE PRIZE.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.18
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 2001,
+        "month": 9
+      },
+      "stories": [
+        {
+          "headline": "BUSH AND TOP AIDES PROCLAIM POLICY OF 'ENDING' STATES THAT BACK TERROR; LOCAL AIRPORTS SHUT AFTER AN ARREST",
+          "summary": "Ten people are taken into custody at Kennedy International and La Guardia Airports shortly after they reopen for first time since terrorist attacks; authorities then shut all three major New York-area airports again; law enforcement officials say one of those held was carrying false pilot's identification; say one was wearing American Airlines crew uniform on and tried to board flight to Los Angeles around time of hijackings, only to become infuriated when it was canceled because of attacks at World Trade Center; Italian police reopen inquiry into theft of American Airlines uniform and credential in Rome four months ago; authorities say several of those detained showed up at airport with tickets for flights canceled on and tried to use them; man with false pilot's identification is arrested, and he and others are being questioned to determine whether they are part of plot to attack American targets (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/WTC_smoking_on_9-11.jpeg/1280px-WTC_smoking_on_9-11.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2001/09/14/us/after-attacks-airports-bush-top-aides-proclaim-policy-ending-states-that-back.html"
+        },
+        {
+          "headline": "Attacks Spur a Surge of Interest in Religion; As Attendance at Services Rises, Clerics Hope for a General Moral Uplift",
+          "summary": "Many churches and religious groups are stepping forward in wake of World Trade Center disaster to confort, offer prayers and proselytize; in and around New York, houses of worship are more crowded than they have been in years; photos (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/American_Airlines_Airplane.jpg/1280px-American_Airlines_Airplane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2001/09/30/nyregion/attacks-spur-surge-interest-religion-attendance-services-rises-clerics-hope-for.html"
+        },
+        {
+          "headline": "Voices Not Silenced, Feet Not Stilled; As They Return to Work, Artists Talk Performing in a Time of Tragedy",
+          "summary": "Some performing artists in New York City say experience of being on stage has changed, subtly as well as profoundly, after destruction of World Trade Center; photos (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/World_Trade_Center%2C_New_York_City_-_aerial_view_%28March_2001%29-v2.jpg/1280px-World_Trade_Center%2C_New_York_City_-_aerial_view_%28March_2001%29-v2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2001/09/20/theater/voices-not-silenced-feet-not-stilled-they-return-work-artists-talk-performing.html"
+        },
+        {
+          "headline": "After a Pause, Arts Companies Find Their Role; Nationwide, People Turn to Theaters and Concert Halls for a Sense of Community",
+          "summary": "Directors of performing arts companies across country ponder how to react to attacks on World Trade Center and Pentagon; people turn to theaters and concert halls for sense of community; Sir Peter Hall, who is directing Verdi's Otello at Lyric Opera Company in Chicago, says people seem to want to be in theaters in times of tragedy; photo (M)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Snow_won%27t_stop_operations_121228-F-LR266-849.jpg/1280px-Snow_won%27t_stop_operations_121228-F-LR266-849.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2001/09/18/theater/after-pause-arts-companies-find-their-role-nationwide-people-turn-theaters.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/WTC_smoking_on_9-11.jpeg/1280px-WTC_smoking_on_9-11.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: BUSH AND TOP AIDES PROCLAIM POLICY OF 'ENDING' STATES THAT BACK TERROR; Attacks Spur a Surge of Interest in Religion; Voices Not Silenced, Feet Not Stilled.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.881
+      }
+    }
+  ]
+}
