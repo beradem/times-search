@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:39:05.756607+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "answer": {
+        "year": 1974,
+        "month": 8
+      },
+      "stories": [
+        {
+          "headline": "NIXON CALLS AIDES IN POSSIBLE MOVE ON IMPEACHMENT",
+          "summary": "Pres Nixon summons his chief defense atty James D St Clair, press sec Ronald L Ziegler, chief of staff Alexander M Haig Jr and speech writers Raymond K Price Jr and Patrick J Buchanan to Camp David, Md, arousing speculation that some new move is contemplated as result of Cong impeachment drive; deputy press sec Gerald L Warren says he knows of no plans for speech but does not rule out possibility that Nixon is preparing new response to pressures for impeachment; options open to Nixon noted; lr Sen R P Griffin sent to Pres Nixon warning that if Nixon defies Sen subpoenas for tapes Griffin will vote for conviction discussed; Repr J J Rhodes cancels news conf, in which he was to announce how he would vote on impeachment, because of illness (L)",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Opening_day_of_the_Nixon_impeachment_inquiry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1974/08/05/archives/nixon-calls-aides-in-possible-move-on-impeachment-went-with-family.html"
+        },
+        {
+          "headline": "All Europe Suddenly Focuses On the Political Crisis in U.S.",
+          "summary": "W Eur is swept by storm of intense reaction to Pres Nixon's latest disclosures in Watergate scandal; US pol crisis has suddenly eclipsed all other issues in public debate; Govt officials reluctant to comment publicly but press comment is most caustic in memory, some papers calling for Nixons resignation; several papers quoted (L)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/1280px-Watergate_complex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1974/08/08/archives/all-europe-suddenly-focuses-on-the-political-crisis-in-us-europe.html"
+        },
+        {
+          "headline": "CYPRUS FIGHTING RESUMES AS PEACE TALKS COLLAPSE; U.N. CALLED INTO SESSION",
+          "summary": "Fighting resumes on Cyprus shortly after peace talks break down in Geneva; Brit Sec James Callaghan calls for emergency meeting of UN Security Council; Turkish planes bomb Nicosia and area near airport; 2 hrs before attack, Turkish radio warns ships and civil aircraft to stay clear of area; AP and Reuters repts possibility that Greece is withdrawing from NATO; Greek Foreign Min George Mavros is quoted as saying 'NATO does not exist for Greece'; illus of Callaghan, Mavros and Turkish Foreign Min Turan Gunes leaving Geneva peace talks (S)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/First_Turkish_Paratroopers_into_the_rocks_in_Kyrenia%2C_Northern_Cyprus._%2820.07.1974%2C_Peace_Operation%29.jpg/1280px-First_Turkish_Paratroopers_into_the_rocks_in_Kyrenia%2C_Northern_Cyprus._%2820.07.1974%2C_Peace_Operation%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1974/08/14/archives/cyprus-fighting-resumes-as-peace-talks-collapse-un-called-into.html"
+        },
+        {
+          "headline": "Poll Fear a Depression Is Ahead; Ford's Vow to Curb Inflation Stirs Hope",
+          "summary": "Gallup Poll taken 2 wks ago shows that 46% of those questioned fear US is headed for depression such as 1 experienced in '30s; total of 44% do not believe depression is coming, while other 10% have no opinion; finds that 68% of public believe econ situation will worsen over next 6 mos, while 13% think it will get better, 15% feel situation will be same and 4% have no opinion; NY Times survey conducted last wk finds that Pres Ford's vow to curb inflation offers hope; consumers, students, businessmen and housewives comment (L)",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Workshop_Session_-_ICT_Economic_and_Industry_Expert_Roundtable-_Emerging_Trends_in_Economic_and_Finance_of_Telecommunication-ICTs.jpg/1280px-Workshop_Session_-_ICT_Economic_and_Industry_Expert_Roundtable-_Emerging_Trends_in_Economic_and_Finance_of_Telecommunication-ICTs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1974/08/18/archives/46-in-poll-fear-a-depression-is-ahead-fords-vow-to-curb-inflation.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Opening_day_of_the_Nixon_impeachment_inquiry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: NIXON CALLS AIDES IN POSSIBLE MOVE ON IMPEACHMENT; All Europe Suddenly Focuses On the Political Crisis in U.S.; CYPRUS FIGHTING RESUMES AS PEACE TALKS COLLAPSE.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.631
+      }
+    },
+    {
+      "round": 2,
+      "answer": {
+        "year": 2012,
+        "month": 10
+      },
+      "stories": [
+        {
+          "headline": "Panicked Evacuations Mix With Nonchalance in Hurricane Sandy’s Path",
+          "summary": "In New York City, with memories of last year’s less-than-ferocious Hurricane Irene still fresh, some skeptical residents simply would not move.",
+          "image": "https://static01.nyt.com/images/2012/10/29/nyregion/EVAC1/EVAC1-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2012/10/29/nyregion/panicked-evacuations-mix-with-nonchalance-in-hurricane-sandys-path.html"
+        },
+        {
+          "headline": "Voters Give Romney Better Grades for Leadership, Polls in 3 States Find",
+          "summary": "Mitt Romney is seen by more voters as a strong leader after his debate performance last week, but positive economic news appears to have buffered President Obama.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Fran%C3%A7ois_Hollande_-_Janvier_2012_%28cropped%29_for_ITN.jpg/1280px-Fran%C3%A7ois_Hollande_-_Janvier_2012_%28cropped%29_for_ITN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/2012/10/11/us/politics/voters-give-mitt-romney-better-leadership-grades-polls-find.html"
+        },
+        {
+          "headline": "Suspect in Libya Attack, in Plain Sight, Scoffs at U.S.",
+          "summary": "Days after President Obama vowed to apprehend those behind the attack on American diplomats, a suspected ringleader spent an evening at a luxury hotel full of journalists.",
+          "image": "https://static01.nyt.com/images/2012/10/19/world/benghazi/benghazi-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2012/10/19/world/africa/suspect-in-benghazi-attack-scoffs-at-us.html"
+        },
+        {
+          "headline": "Utah Mayor Hopes Star Turn, and Romney’s Star Power, Lift Her to the House",
+          "summary": "Mia Love would be the first black Republican woman in the House, but she says the only history she wants to make is “getting our country on track.”",
+          "image": "https://static01.nyt.com/images/2012/10/31/us/LOVE/LOVE-superJumbo.jpg",
+          "image_source": "The New York Times",
+          "url": "https://www.nytimes.com/2012/10/31/us/politics/mia-love-mayor-in-utah-seeks-path-to-congress.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://static01.nyt.com/images/2012/10/29/nyregion/EVAC1/EVAC1-superJumbo.jpg",
+        "source": "The New York Times"
+      },
+      "blurb": "Among the month's major headlines: Panicked Evacuations Mix With Nonchalance in Hurricane Sandy’s Path; Voters Give Romney Better Grades for Leadership, Polls in 3 States Find; Suspect in Libya Attack, in Plain Sight, Scoffs at U.S..",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.885
+      }
+    },
+    {
+      "round": 3,
+      "answer": {
+        "year": 1944,
+        "month": 6
+      },
+      "stories": [
+        {
+          "headline": "FIFTH OF ELBA WON IN FRENCH INVASION; Allied Naval Force Covers Landings -- Germans Continue Headlong Retreat in Italy FIFTH OF ELBA WON IN FRENCH INVASION FRENCH LAND ON ELBA AS ALLIES SWEEP ON IN ITALY",
+          "summary": "Rome fall discussed; illus; Clark entering Rome illus",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/IV_corpo_durante_la_campagna_di_Russia.jpg/1280px-IV_corpo_durante_la_campagna_di_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1944/06/18/archives/fifth-of-elba-won-in-french-invasion-allied-naval-force-covers-land.html"
+        },
+        {
+          "headline": "DEWEY BUILDS UP PARTY PLATFORM ON 2 MAJOR POINTS; Meeting Several Hundred News Reporters, He Backs Hull Reciprocal Trade Plan BUT AS REPUBLICAN POLICY International Police Force Is Opposed -- He Praises SEC, but Not Its Enforcement REPUBLICAN NOMINEES DISCUSS PLANS OVER BREAKFAST DEWEY BUILDS UP PARTY PLATFORM",
+          "summary": "Conf with Natl Com subcom",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1944/06/30/archives/dewey-builds-up-party-platform-on-2-major-points-meeting-several.html"
+        },
+        {
+          "headline": "DEWEY TO ACCEPT IF HE IS 'DRAFTED,' HIS ADVISERS ADMIT; All Doubt Ended as Sprague, Brownell and Jaeckle Leave for Chicago Ahead of Time STATEMENT IS DUE TODAY Trip of Closest Political Aides Comes After Week-End of Talks With the Governor DEWEY MEN ADMIT HE IS READY TO RUN",
+          "summary": "Dewey advisers on way to Chicago",
+          "image": null,
+          "image_source": null,
+          "url": "https://www.nytimes.com/1944/06/19/archives/dewey-to-accept-if-he-is-drafted-his-advisers-admit-all-doubt-ended.html"
+        },
+        {
+          "headline": "AIR ROUTES MAPPED FOR 140,000 MILES CIRCLING THE WORLD; Civil Aeronautics Board Shows 'Basic Draft' of Operations Proposed When War Ends 100 CARRIER APPLICANTS Chairman Stresses Point That Landing Rights Overseas Is State Department Problem AIR ROUTES MAPPED CIRCLE THE WORLD",
+          "summary": "sought by more than 100 lines for world service",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg/1280px-Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "image_source": "Wikimedia Commons",
+          "url": "https://www.nytimes.com/1944/06/14/archives/air-routes-mapped-for-140000-miles-circling-the-world-civil.html"
+        }
+      ],
+      "reveal_image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/IV_corpo_durante_la_campagna_di_Russia.jpg/1280px-IV_corpo_durante_la_campagna_di_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "source": "Wikimedia Commons"
+      },
+      "blurb": "Among the month's major headlines: FIFTH OF ELBA WON IN FRENCH INVASION; DEWEY BUILDS UP PARTY PLATFORM ON 2 MAJOR POINTS; DEWEY TO ACCEPT IF HE IS 'DRAFTED,' HIS ADVISERS ADMIT.",
+      "ranking": {
+        "mode": "topic-clusters",
+        "keyword_coverage": 0.667
+      }
+    }
+  ]
+}
